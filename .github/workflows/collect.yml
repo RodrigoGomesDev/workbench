@@ -3,10 +3,15 @@ name: collect
 # Reads the public repos every 10 minutes and publishes feed.json on the `data` branch, which the page
 # loads from raw.githubusercontent.com. The branch holds a single commit that is replaced on every run,
 # so the history of main stays about code, not data.
+#
+# It also runs when ci or pages finish on main. A push used to start this workflow at the same time as those
+# two, so the feed caught them as queued and showed them as running until the next scheduled run.
 on:
   schedule:
     - cron: '*/10 * * * *'
-  push:
+  workflow_run:
+    workflows: [ci, pages]
+    types: [completed]
     branches: [main]
   workflow_dispatch:
 

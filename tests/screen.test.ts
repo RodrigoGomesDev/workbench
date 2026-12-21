@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { width } from '../src/shared/tui.ts';
 import type { LabEvent } from '../src/shared/types.ts';
 import { strings } from '../web/src/i18n.ts';
-import { screen, WIDE, type ScreenState } from '../web/src/screen.ts';
+import { LIVE_WITHIN_MS, screen, scopeOf, STALE_AFTER_MIN, WIDE, type ScreenState } from '../web/src/screen.ts';
 
 const ev = (id: string, repo: string, at: string, extra: Partial<LabEvent> = {}): LabEvent => ({
   id,
@@ -77,5 +77,25 @@ describe('terminal screen', () => {
   it('shows a loading state before the feed arrives', () => {
     const out = text(base({ scope: 'loading', events: [] })).join('\n');
     expect(out).toContain('loading...');
+  });
+});
+
+describe('header badge', () => {
+  it('is live while the feed is fresh', () => {
+    expect(scopeOf('ready', STALE_AFTER_MIN, null)).toBe('live');
+  });
+
+  it('stays live with an old feed while the events API keeps answering', () => {
+    expect(scopeOf('ready', 300, 60_000)).toBe('live');
+  });
+
+  it('is behind when the feed is old and the live channel is silent', () => {
+    expect(scopeOf('ready', 300, null)).toBe('stale');
+    expect(scopeOf('ready', 300, LIVE_WITHIN_MS + 1)).toBe('stale');
+  });
+
+  it('reports loading and errors before the feed arrives', () => {
+    expect(scopeOf('loading', null, 1000)).toBe('loading');
+    expect(scopeOf('error', null, 1000)).toBe('error');
   });
 });

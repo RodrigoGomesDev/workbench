@@ -17,6 +17,21 @@ const FILTERS: Record<Filter, EventKind[] | null> = {
 
 export type Scope = 'live' | 'stale' | 'loading' | 'error';
 
+/** The collector runs every 10 minutes, but GitHub's scheduler often lags by hours; past this the feed alone is "behind". */
+export const STALE_AFTER_MIN = 30;
+/** The events API is polled every 60 s; an answer this recent means the page is still following GitHub live. */
+export const LIVE_WITHIN_MS = 3 * 60 * 1000;
+
+/**
+ * What the header badge says. An old feed only means "behind" when the live channel is silent too: while the
+ * events API keeps answering, new pushes and PRs still reach the page within a minute.
+ */
+export function scopeOf(status: 'loading' | 'error' | 'ready', feedAgeMin: number | null, liveAgeMs: number | null): Scope {
+  if (status !== 'ready') return status === 'error' ? 'error' : 'loading';
+  if (feedAgeMin !== null && feedAgeMin <= STALE_AFTER_MIN) return 'live';
+  return liveAgeMs !== null && liveAgeMs <= LIVE_WITHIN_MS ? 'live' : 'stale';
+}
+
 export interface ScreenState {
   cols: number;
   lang: Lang;

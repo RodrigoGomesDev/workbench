@@ -4,6 +4,9 @@ name: collect
 # loads from raw.githubusercontent.com. The branch holds a single commit that is replaced on every run,
 # so the history of main stays about code, not data.
 #
+# GitHub runs scheduled workflows late and sometimes hours apart, so the page does not rely on this alone:
+# it also polls the public events API every minute and stays "live" while that answers.
+#
 # It also runs when ci or pages finish on main. A push used to start this workflow at the same time as those
 # two, so the feed caught them as queued and showed them as running until the next scheduled run.
 on:

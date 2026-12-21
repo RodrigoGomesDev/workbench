@@ -2,12 +2,10 @@ import { useEffect, useRef, useState } from 'react';
 import { DAY_MINUTES, REPLAY_SECONDS } from '../../src/shared/replay.ts';
 import { minuteOfDay, recentDays } from '../../src/shared/time.ts';
 import { strings, type Lang } from './i18n.ts';
-import { FILTER_ORDER, screen, type Filter, type Scope } from './screen.ts';
+import { FILTER_ORDER, screen, scopeOf, type Filter } from './screen.ts';
 import { Terminal, useColumns } from './Terminal.tsx';
 import { useNow, useWorkbench } from './useWorkbench.ts';
 
-/** The collector runs every 10 minutes, but GitHub's scheduler can lag; past this the header says "behind". */
-const STALE_AFTER_MIN = 30;
 /** A run still "running" after this long is almost certainly a run the collector saw before it finished. */
 const RUNNING_WINDOW_MIN = 6 * 60;
 const LOG_PAGE = 40;
@@ -21,7 +19,7 @@ function initialLang(): Lang {
 export function App() {
   const [lang, setLang] = useState<Lang>(initialLang);
   const s = strings[lang];
-  const { state, events, fresh } = useWorkbench();
+  const { state, events, fresh, liveAt } = useWorkbench();
   const now = useNow(1000);
   const nowIso = new Date(now).toISOString();
   const days = recentDays(nowIso, 7);
@@ -135,7 +133,7 @@ export function App() {
   }, []);
 
   const feedAgeMin = state.status === 'ready' ? Math.max(0, Math.floor((now - Date.parse(state.feed.generatedAt)) / 60000)) : null;
-  const scope: Scope = state.status === 'ready' ? (feedAgeMin! > STALE_AFTER_MIN ? 'stale' : 'live') : state.status === 'error' ? 'error' : 'loading';
+  const scope = scopeOf(state.status, feedAgeMin, liveAt === null ? null : now - liveAt);
   const active = events.filter((e) => (e.status === 'running' || e.status === 'queued') && now - Date.parse(e.at) < RUNNING_WINDOW_MIN * 60000);
 
   const lines = screen({

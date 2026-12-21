@@ -1,5 +1,5 @@
 {
-  "name": "bancada",
+  "name": "workbench",
   "version": "0.1.0",
   "description": "A live page of what is being built on my public GitHub repos: commits, pull requests, CI runs and deploys, with a replay of the day in 60 seconds.",
   "private": true,
@@ -8,7 +8,7 @@
   "author": "Rodrigo Gomes",
   "repository": {
     "type": "git",
-    "url": "https://github.com/RodrigoGomesDev/bancada.git"
+    "url": "https://github.com/RodrigoGomesDev/workbench.git"
   },
   "engines": {
     "node": ">=24"

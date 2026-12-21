@@ -63,7 +63,7 @@ describe('deployments', () => {
   });
 
   it('links to the deployed URL and names the environment', () => {
-    const events = deploymentsFromRepo(portfolio, { ...opts, selfRepo: 'bancada' });
+    const events = deploymentsFromRepo(portfolio, { ...opts, selfRepo: 'workbench' });
     const production = events.find((e) => e.title === 'Production')!;
     expect(production.status).toBe('success');
     expect(production.url).toMatch(/^https:\/\//);
@@ -71,12 +71,12 @@ describe('deployments', () => {
   });
 
   it('skips the page repo itself, which redeploys all the time', () => {
-    expect(deploymentsFromRepo({ ...clima, name: 'bancada' }, { ...opts, selfRepo: 'bancada' })).toEqual([]);
+    expect(deploymentsFromRepo({ ...clima, name: 'workbench' }, { ...opts, selfRepo: 'workbench' })).toEqual([]);
   });
 });
 
 describe('workflow runs', () => {
-  const ciOpts = { ...opts, selfRepo: 'bancada', selfWorkflow: 'collect' };
+  const ciOpts = { ...opts, selfRepo: 'workbench', selfWorkflow: 'collect' };
 
   it('maps finished runs with a duration and running runs without one', () => {
     const events = runsFromRepo('clima-capitais', runs.workflow_runs, ciOpts);
@@ -94,7 +94,7 @@ describe('workflow runs', () => {
 
   it("hides the page's own scheduled collector", () => {
     const own = runs.workflow_runs.map((r) => ({ ...r, name: 'collect', event: 'schedule' }));
-    expect(runsFromRepo('bancada', own, ciOpts)).toEqual([]);
+    expect(runsFromRepo('workbench', own, ciOpts)).toEqual([]);
   });
 
   it('maps conclusions', () => {

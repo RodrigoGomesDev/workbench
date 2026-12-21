@@ -5,3 +5,4 @@ web/public/feed.json
 test-results/
 playwright-report/
 .DS_Store
+out/

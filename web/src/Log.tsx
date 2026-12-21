@@ -3,6 +3,7 @@ import { repoLabel } from '../../src/shared/repos.ts';
 import { localClock, localDay } from '../../src/shared/time.ts';
 import type { EventKind, LabEvent } from '../../src/shared/types.ts';
 import { dayLabel, type Lang, type Strings } from './i18n.ts';
+import { Pencil } from './Pencil.tsx';
 
 type Filter = 'all' | 'commits' | 'prs' | 'ci' | 'deploys';
 
@@ -75,7 +76,7 @@ export function Log({ events, fresh, today, yesterday, lang, s }: Props) {
                 </a>
                 <span className="row-meta">
                   {e.detail && <span className="mono detail">{e.detail}</span>}
-                  {e.status && e.status !== 'success' && <span className={`status status-${e.status}`}>{s.statuses[e.status]}</span>}
+                  {e.status && <Pencil status={e.status} seed={e.id} label={s.statuses[e.status]} />}
                   {fresh.has(e.id) && <span className="badge">{s.newBadge}</span>}
                 </span>
               </li>

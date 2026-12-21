@@ -788,3 +788,30 @@ time,
     animation: none !important;
   }
 }
+
+/* Grease pencil */
+
+.pencil {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  overflow: visible;
+}
+
+.pencil path {
+  fill: none;
+  stroke: var(--pencil);
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.92;
+}
+
+.pencil-success path {
+  stroke: var(--pencil-ok);
+}
+
+.pencil-failure path {
+  stroke: var(--pencil-fail);
+  stroke-width: 2.9;
+}

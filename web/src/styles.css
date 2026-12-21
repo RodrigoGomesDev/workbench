@@ -543,156 +543,6 @@ time,
   text-overflow: ellipsis;
 }
 
-/* Chips */
-
-.chip {
-  font-family: var(--mono);
-  font-size: 11px;
-  padding: 1px 7px;
-  border-radius: 5px;
-  border: 1.5px solid currentColor;
-  white-space: nowrap;
-}
-
-.kind-commit,
-.kind-push {
-  color: var(--ink);
-}
-
-.kind-pr_opened,
-.kind-pr_merged {
-  color: var(--signal);
-}
-
-.kind-ci {
-  color: var(--run);
-}
-
-.kind-deploy {
-  color: var(--ok);
-}
-
-/* Log */
-
-.filters {
-  display: flex;
-  gap: 6px;
-  flex-wrap: wrap;
-}
-
-.log-day h3 {
-  margin: 20px 0 6px;
-  font-family: var(--mono);
-  font-size: 12px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--muted);
-}
-
-.log-day ol {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.row {
-  display: grid;
-  grid-template-columns: 48px 92px 140px minmax(0, 1fr) auto;
-  gap: 12px;
-  align-items: baseline;
-  padding: 7px 8px;
-  border-bottom: 1px solid var(--paper-2);
-}
-
-.row:hover {
-  background: var(--paper);
-}
-
-.row.fresh {
-  background: #fde9dc;
-  animation: arrive 900ms ease-out;
-}
-
-@keyframes arrive {
-  from {
-    background: #f9c29f;
-  }
-}
-
-.row time {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.row .chip {
-  justify-self: start;
-}
-
-.row .repo {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  font-size: 14px;
-}
-
-.row-title {
-  text-decoration: none;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.row-title:hover {
-  text-decoration: underline;
-}
-
-.row-meta {
-  display: flex;
-  gap: 8px;
-  align-items: baseline;
-}
-
-.detail {
-  color: var(--muted);
-  font-size: 12px;
-}
-
-.status {
-  font-family: var(--mono);
-  font-size: 11px;
-  font-weight: 600;
-  text-transform: uppercase;
-}
-
-.status-failure {
-  color: var(--fail);
-}
-
-.status-running,
-.status-queued {
-  color: var(--run);
-}
-
-.status-cancelled,
-.status-skipped {
-  color: var(--muted);
-}
-
-.badge {
-  font-family: var(--mono);
-  font-size: 10px;
-  text-transform: uppercase;
-  background: var(--signal);
-  color: #fff;
-  border-radius: 4px;
-  padding: 1px 5px;
-}
-
-.more {
-  margin-top: 14px;
-}
-
 /* Footer */
 
 .footer {
@@ -762,20 +612,6 @@ time,
     min-width: 880px;
   }
 
-  .row {
-    grid-template-columns: 44px auto minmax(0, 1fr);
-    row-gap: 2px;
-  }
-
-  .row-title {
-    grid-column: 1 / -1;
-    white-space: normal;
-  }
-
-  .row-meta {
-    grid-column: 1 / -1;
-  }
-
   .footer {
     flex-direction: column;
   }
@@ -814,4 +650,273 @@ time,
 .pencil-failure path {
   stroke: var(--pencil-fail);
   stroke-width: 2.9;
+}
+
+/* Boards: the panels of the console */
+
+.board {
+  position: relative;
+  background: var(--desk-2);
+  border: 1px solid #1c2621;
+  border-top-color: var(--rail-hi);
+  border-radius: 6px;
+  padding: 18px 20px 20px;
+  margin-bottom: 18px;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.04), 0 2px 0 #1a231e;
+}
+
+/* Screws in the corners of each panel. */
+.board::before,
+.board::after {
+  content: '';
+  position: absolute;
+  top: 7px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--rail-hi);
+  box-shadow: inset 0 -1px 0 #1c2621;
+}
+
+.board::before {
+  left: 7px;
+}
+
+.board::after {
+  right: 7px;
+}
+
+.board-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+/* An engraved label plate. */
+.plate {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--on-desk);
+}
+
+.keys {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+/* Console keys: square, a little raised, pressed ones lit like a printed strip. */
+.key {
+  border: 1px solid #1c2621;
+  border-top-color: var(--rail-hi);
+  border-radius: 3px;
+  background: var(--rail);
+  color: var(--on-desk);
+  padding: 5px 11px;
+  font-family: var(--sans);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  box-shadow: 0 2px 0 #1c2621;
+}
+
+.key:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: none;
+}
+
+.key[aria-pressed='true'],
+.key[aria-selected='true'] {
+  background: var(--strip-ci);
+  border-color: var(--strip-ci);
+  color: var(--ink);
+}
+
+.key:focus-visible,
+.strip:focus-visible {
+  outline: 2px solid var(--phosphor);
+  outline-offset: 2px;
+}
+
+.rack-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 18px 0 6px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--rail);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--on-desk-2);
+}
+
+.rack-label .mono {
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+
+/* A rack holds strips stacked on a rail. */
+.rack {
+  list-style: none;
+  margin: 0;
+  padding: 6px;
+  display: grid;
+  gap: 4px;
+  background: linear-gradient(90deg, var(--rail) 0 4px, #1f2924 4px calc(100% - 4px), var(--rail) calc(100% - 4px));
+  border-radius: 3px;
+}
+
+/* Flight strips */
+
+.strip {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) 58px 58px 40px;
+  min-height: 42px;
+  color: var(--ink);
+  text-decoration: none;
+  background: var(--strip-ci);
+  border-radius: 2px;
+  box-shadow: 0 1px 0 rgb(0 0 0 / 0.35);
+}
+
+.strip.compact {
+  grid-template-columns: 56px minmax(0, 1fr) 50px 34px;
+  min-height: 38px;
+}
+
+.strip-commit {
+  background: var(--strip-commit);
+}
+
+.strip-pr {
+  background: var(--strip-pr);
+}
+
+.strip-deploy {
+  background: var(--strip-deploy);
+}
+
+.strip:hover .f-title {
+  text-decoration: underline;
+}
+
+.f {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  padding: 3px 7px;
+  border-left: 1px solid var(--strip-line);
+}
+
+.f:first-child {
+  border-left: 0;
+}
+
+.f small {
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  line-height: 1.3;
+}
+
+.f-call b {
+  font-family: var(--mono);
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
+
+.f-call small {
+  font-family: var(--mono);
+}
+
+.f-main .f-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.f-main small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-transform: none;
+  letter-spacing: 0.02em;
+  font-size: 10px;
+}
+
+.f-time time,
+.f-dur span {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.f-mark {
+  position: relative;
+  align-items: center;
+}
+
+.fresh-tag {
+  position: absolute;
+  right: 100%;
+  top: 50%;
+  margin-right: 4px;
+  transform: translateY(-50%) rotate(-6deg);
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--pencil-fail);
+  pointer-events: none;
+}
+
+.strip.fresh {
+  animation: print 420ms steps(6, end);
+}
+
+/* A strip coming out of the printer: revealed top to bottom in a few hard steps. */
+@keyframes print {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+}
+
+.quiet {
+  color: var(--on-desk-2);
+  padding: 14px 0;
+  margin: 0;
+}
+
+.more {
+  margin-top: 12px;
+}
+
+@media (max-width: 760px) {
+  .board {
+    padding: 16px 12px 14px;
+  }
+
+  .strip {
+    grid-template-columns: 54px minmax(0, 1fr) 50px 34px;
+  }
+
+  .strip .f-dur {
+    display: none;
+  }
+
+  .rack {
+    padding: 4px;
+  }
 }

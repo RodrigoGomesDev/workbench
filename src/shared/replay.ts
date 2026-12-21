@@ -72,3 +72,26 @@ export function dayStats(events: LabEvent[]): DayStats {
   }
   return stats;
 }
+
+export interface Bay {
+  repo: string;
+  /** Strips printed into this bay so far. */
+  count: number;
+  /** The newest strips, newest first: a bay only holds so many. */
+  top: PlacedEvent[];
+}
+
+/** One bay per lane with what has been printed into it by `shown` (oldest first, as revealed). */
+export function bays(model: ReplayModel, shown: PlacedEvent[], capacity: number): Bay[] {
+  const byRepo = Map.groupBy(shown, (e) => e.repo);
+  return model.lanes.map((repo) => {
+    const list = byRepo.get(repo) ?? [];
+    return { repo, count: list.length, top: list.slice(-capacity).reverse() };
+  });
+}
+
+/** While the replay is inside a run, its strip shows it running; once past its end, the real outcome. */
+export function statusAt(e: PlacedEvent, minute: number): LabEvent['status'] {
+  if (!e.status || e.end <= e.start) return e.status;
+  return minute < e.end ? 'running' : e.status;
+}

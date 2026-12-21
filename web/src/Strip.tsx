@@ -1,6 +1,6 @@
 import { callsign, repoLabel } from '../../src/shared/repos.ts';
 import { localClock } from '../../src/shared/time.ts';
-import type { EventKind, LabEvent } from '../../src/shared/types.ts';
+import type { EventKind, EventStatus, LabEvent } from '../../src/shared/types.ts';
 import type { Strings } from './i18n.ts';
 import { Pencil } from './Pencil.tsx';
 
@@ -29,15 +29,19 @@ interface Props {
   /** Narrow bays drop the duration box. */
   compact?: boolean;
   fresh?: boolean;
+  /** Comes out of the printer when it mounts (replay). */
+  printed?: boolean;
+  /** Status to draw instead of the final one, e.g. a run still in progress at this point of the replay. */
+  status?: EventStatus | undefined;
 }
 
 /** One event as a flight progress strip: boxed fields, colored by kind, with a grease-pencil status mark. */
-export function Strip({ e, s, compact = false, fresh = false }: Props) {
+export function Strip({ e, s, compact = false, fresh = false, printed = false, status = e.status }: Props) {
   const dur = duration(e);
   const kindClass = e.kind === 'push' ? 'commit' : e.kind.startsWith('pr_') ? 'pr' : e.kind;
   return (
     <a
-      className={`strip strip-${kindClass}${compact ? ' compact' : ''}${fresh ? ' fresh' : ''}`}
+      className={`strip strip-${kindClass}${compact ? ' compact' : ''}${fresh || printed ? ' fresh' : ''}`}
       href={e.url}
       target="_blank"
       rel="noreferrer"
@@ -66,7 +70,7 @@ export function Strip({ e, s, compact = false, fresh = false }: Props) {
       )}
       <span className="f f-mark">
         {fresh && <span className="fresh-tag">{s.newBadge}</span>}
-        <Pencil status={e.status} seed={e.id} label={e.status ? s.statuses[e.status] : ''} />
+        <Pencil status={status} seed={e.id} label={status ? s.statuses[status] : ''} />
       </span>
     </a>
   );

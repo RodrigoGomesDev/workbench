@@ -20,8 +20,8 @@ export function markFor(status: EventStatus | undefined): MarkShape | null {
   return status ? SHAPES[status] : null;
 }
 
-/** FNV-1a, then mulberry32: small, fast and the same in every browser. */
-function random(seed: string): () => number {
+/** FNV-1a, then mulberry32: small, fast and the same in every browser. Also places radar blips. */
+export function seeded(seed: string): () => number {
   let h = 0x811c9dc5;
   for (let i = 0; i < seed.length; i++) {
     h ^= seed.charCodeAt(i);
@@ -41,7 +41,7 @@ const r1 = (n: number) => Math.round(n * 10) / 10;
 
 /** An SVG path in a 24 x 24 box. */
 export function pencilPath(shape: MarkShape, seed: string): string {
-  const rnd = random(`${shape}:${seed}`);
+  const rnd = seeded(`${shape}:${seed}`);
   const j = (amount: number) => (rnd() - 0.5) * 2 * amount;
   const p = (x: number, y: number, amount = 1.2) => `${r1(x + j(amount))} ${r1(y + j(amount))}`;
   switch (shape) {

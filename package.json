@@ -1,0 +1,45 @@
+{
+  "name": "bancada",
+  "version": "0.1.0",
+  "description": "A live page of what is being built on my public GitHub repos: commits, pull requests, CI runs and deploys, with a replay of the day in 60 seconds.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Rodrigo Gomes",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RodrigoGomesDev/bancada.git"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "collect": "tsx src/collector/cli.ts",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.json && tsc -p web/tsconfig.json"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/geist-mono": "^5.3.1",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.16",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.76.0",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

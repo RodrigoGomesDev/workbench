@@ -125,7 +125,7 @@ export function runsFromRepo(
   opts: NormalizeOptions & { selfRepo: string; selfWorkflow: string },
 ): LabEvent[] {
   return runs
-    .filter((r) => !(repo === opts.selfRepo && r.name === opts.selfWorkflow && r.event === 'schedule'))
+    .filter((r) => !(repo === opts.selfRepo && r.name === opts.selfWorkflow))
     .filter((r) => (r.run_started_at ?? r.created_at) >= opts.since)
     .map((r): LabEvent => {
       const status = runStatus(r);

@@ -92,9 +92,11 @@ describe('workflow runs', () => {
     expect(events.some((e) => e.detail === 'daily')).toBe(true);
   });
 
-  it("hides the page's own scheduled collector", () => {
+  it("hides the page's own collector runs but keeps its CI", () => {
     const own = runs.workflow_runs.map((r) => ({ ...r, name: 'collect', event: 'schedule' }));
     expect(runsFromRepo('workbench', own, ciOpts)).toEqual([]);
+    const ci = runs.workflow_runs.map((r) => ({ ...r, name: 'ci' }));
+    expect(runsFromRepo('workbench', ci, ciOpts)).toHaveLength(ci.length);
   });
 
   it('maps conclusions', () => {

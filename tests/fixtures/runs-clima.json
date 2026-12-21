@@ -1,0 +1,96 @@
+{
+ "total_count": 7,
+ "workflow_runs": [
+  {
+   "id": 50696227013,
+   "name": "pages",
+   "display_title": "Merge pull request #3 from RodrigoGomesDev/dashboard-freshness-line",
+   "status": "completed",
+   "conclusion": "success",
+   "event": "push",
+   "head_branch": "main",
+   "html_url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50696227013",
+   "created_at": "2026-12-20T23:42:22Z",
+   "run_started_at": "2026-12-20T23:42:22Z",
+   "updated_at": "2026-12-20T23:42:59Z"
+  },
+  {
+   "id": 50696227059,
+   "name": "ci",
+   "display_title": "Merge pull request #3 from RodrigoGomesDev/dashboard-freshness-line",
+   "status": "completed",
+   "conclusion": "success",
+   "event": "push",
+   "head_branch": "main",
+   "html_url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50696227059",
+   "created_at": "2026-12-20T23:42:22Z",
+   "run_started_at": "2026-12-20T23:42:22Z",
+   "updated_at": "2026-12-20T23:42:52Z"
+  },
+  {
+   "id": 50696146539,
+   "name": "ci",
+   "display_title": "Data freshness line in the dashboard masthead",
+   "status": "completed",
+   "conclusion": "success",
+   "event": "pull_request",
+   "head_branch": "dashboard-freshness-line",
+   "html_url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50696146539",
+   "created_at": "2026-12-20T23:41:36Z",
+   "run_started_at": "2026-12-20T23:41:36Z",
+   "updated_at": "2026-12-20T23:42:02Z"
+  },
+  {
+   "id": 50642579597,
+   "name": "pages",
+   "display_title": "pages",
+   "status": "completed",
+   "conclusion": "success",
+   "event": "workflow_run",
+   "head_branch": "main",
+   "html_url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50642579597",
+   "created_at": "2026-12-20T15:15:54Z",
+   "run_started_at": "2026-12-20T15:15:54Z",
+   "updated_at": "2026-12-20T15:16:43Z"
+  },
+  {
+   "id": 50642528790,
+   "name": "daily",
+   "display_title": "daily",
+   "status": "completed",
+   "conclusion": "success",
+   "event": "schedule",
+   "head_branch": "main",
+   "html_url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50642528790",
+   "created_at": "2026-12-20T15:15:27Z",
+   "run_started_at": "2026-12-20T15:15:27Z",
+   "updated_at": "2026-12-20T15:15:52Z"
+  },
+  {
+   "id": 50557064947,
+   "name": "pages",
+   "display_title": "Merge pull request #2 from RodrigoGomesDev/plain-text-summary",
+   "status": "completed",
+   "conclusion": "success",
+   "event": "push",
+   "head_branch": "main",
+   "html_url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50557064947",
+   "created_at": "2026-12-20T00:02:51Z",
+   "run_started_at": "2026-12-20T00:02:51Z",
+   "updated_at": "2026-12-20T00:03:32Z"
+  },
+  {
+   "id": 1,
+   "name": "pages",
+   "display_title": "Run that is still going",
+   "status": "in_progress",
+   "conclusion": null,
+   "event": "push",
+   "head_branch": "main",
+   "html_url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50696227013",
+   "created_at": "2026-12-20T23:42:22Z",
+   "run_started_at": "2026-12-20T23:42:22Z",
+   "updated_at": "2026-12-20T23:42:22Z"
+  }
+ ]
+}

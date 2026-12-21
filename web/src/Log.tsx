@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { repoLabel } from '../../src/shared/repos.ts';
-import { localClock, localDay } from '../../src/shared/time.ts';
+import { localDay } from '../../src/shared/time.ts';
 import type { EventKind, LabEvent } from '../../src/shared/types.ts';
 import { dayLabel, type Lang, type Strings } from './i18n.ts';
+import { Strip } from './Strip.tsx';
 
 type Filter = 'all' | 'commits' | 'prs' | 'ci' | 'deploys';
 
@@ -36,15 +36,17 @@ export function Log({ events, fresh, today, yesterday, lang, s }: Props) {
     ({ all: s.all, commits: s.stats.commits, prs: s.stats.pullRequests, ci: 'CI', deploys: s.stats.deploys })[f];
 
   return (
-    <section className="card log" aria-labelledby="log-title">
-      <header className="log-head">
-        <h2 id="log-title">{s.feed}</h2>
-        <div className="filters" role="group" aria-label={s.feed}>
+    <section className="board log" aria-labelledby="log-title">
+      <header className="board-head">
+        <h2 id="log-title" className="plate">
+          {s.feed}
+        </h2>
+        <div className="keys" role="group" aria-label={s.feed}>
           {(Object.keys(FILTERS) as Filter[]).map((f) => (
             <button
               key={f}
               type="button"
-              className="filter"
+              className="key"
               aria-pressed={f === filter}
               onClick={() => {
                 setFilter(f);
@@ -61,23 +63,14 @@ export function Log({ events, fresh, today, yesterday, lang, s }: Props) {
 
       {[...groups].map(([day, list]) => (
         <div key={day} className="log-day">
-          <h3>{dayLabel(day, today, yesterday, lang, s)}</h3>
-          <ol>
+          <h3 className="rack-label">
+            <span>{dayLabel(day, today, yesterday, lang, s)}</span>
+            <span className="mono">{day}</span>
+          </h3>
+          <ol className="rack">
             {list.map((e) => (
-              <li key={e.id} className={fresh.has(e.id) ? 'row fresh' : 'row'}>
-                <time className="mono" dateTime={e.at}>
-                  {localClock(e.at)}
-                </time>
-                <span className={`chip kind-${e.kind}`}>{s.kinds[e.kind]}</span>
-                <span className="repo">{repoLabel(e.repo)}</span>
-                <a className="row-title" href={e.url} target="_blank" rel="noreferrer">
-                  {e.title}
-                </a>
-                <span className="row-meta">
-                  {e.detail && <span className="mono detail">{e.detail}</span>}
-                  {e.status && e.status !== 'success' && <span className={`status status-${e.status}`}>{s.statuses[e.status]}</span>}
-                  {fresh.has(e.id) && <span className="badge">{s.newBadge}</span>}
-                </span>
+              <li key={e.id}>
+                <Strip e={e} s={s} fresh={fresh.has(e.id)} />
               </li>
             ))}
           </ol>
@@ -85,7 +78,7 @@ export function Log({ events, fresh, today, yesterday, lang, s }: Props) {
       ))}
 
       {visible.length === limit && (
-        <button type="button" className="ghost more" onClick={() => setLimit((l) => l + PAGE)}>
+        <button type="button" className="key more" onClick={() => setLimit((l) => l + PAGE)}>
           +{PAGE}
         </button>
       )}

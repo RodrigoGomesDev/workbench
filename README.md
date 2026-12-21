@@ -1,12 +1,12 @@
 # workbench
 
 A live page of what is being built on my public GitHub repos: commits landing on main, pull requests, CI runs and
-deploys. Press **Replay the day** and 24 hours of work play in 60 seconds, printed as strips into one bay per repo.
+deploys. It looks and works like a terminal dashboard in the spirit of htop: a repos panel with a sparkline per hour,
+the day's counters as meters, recent CI runs and deploys, and the log. Press space and the whole day replays in 60
+seconds.
 
-It looks like an air traffic control strip board: every event is a flight progress strip colored by kind, every repo
-has a four-letter callsign, status is a grease-pencil mark (tick, cross, slash while running, circle while queued),
-and the live signal is a small radar scope that stops sweeping when the feed falls behind. Type is B612, the
-typeface designed for cockpit screens.
+Keys: `space` play or pause, `<` `>` change day, `r` restart, `f` or `1`-`5` filter the log, `m` more, `l` language.
+Everything is clickable too.
 
 **Live:** https://rodrigogomesdev.github.io/workbench/
 
@@ -30,11 +30,12 @@ page (React, GitHub Pages) <─────────────────�
 - **One event model.** Every source becomes a `LabEvent` (`commit`, `push`, `pr_opened`, `pr_merged`, `ci`,
   `deploy`) with a stable id, so the live layer and the feed merge without duplicates.
 - **São Paulo time.** "Today" and the replay's 24 hours follow São Paulo's clock wherever the visitor is.
-- **Replay.** Events are placed by minute of the day and printed into their repo's bay as the clock runs through
-  the day in 60 seconds. A CI run or deploy shows a running slash until the replay passes its end, then its real
-  mark. A 24-hour ruler shows the day's traffic and seeks when clicked. Today's replay stops at the current time.
-- **Hand-drawn, but stable.** Each grease-pencil mark wobbles a little, seeded by the event id, so it never changes
-  between renders.
+- **Replay.** Events are placed by minute of the day; as the replay runs through the day in 60 seconds, the
+  sparklines, counters and jobs show only what had happened by then, and a run shows RUN until the replay passes its
+  end. The bar under the day tabs seeks when clicked. Today's replay stops at the current time.
+- **A real text grid.** The page measures how many monospace cells fit and one pure function draws the screen as
+  lines of text (`web/src/screen.ts`, helpers in `src/shared/tui.ts`). Titles are cleaned to characters that are
+  one cell wide, and a test checks that every line has the same width at several sizes.
 
 ## What it shows, and what it never shows
 

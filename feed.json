@@ -1,0 +1,2990 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-26T11:57:35.453Z",
+ "owner": "RodrigoGomesDev",
+ "repos": [
+  "workbench",
+  "t3code",
+  "rodrigogomesdev.com",
+  "RodrigoGomesDev",
+  "clima-capitais",
+  "tinysql",
+  "regex-automata",
+  "kiwi-lang",
+  "json2types"
+ ],
+ "windowDays": 8,
+ "events": [
+  {
+   "id": "deploy:clima-capitais:8846715862",
+   "kind": "deploy",
+   "repo": "clima-capitais",
+   "at": "2026-12-25T16:37:20Z",
+   "endAt": "2026-12-25T16:37:39Z",
+   "title": "github-pages",
+   "url": "https://rodrigogomesdev.github.io/clima-capitais/",
+   "status": "success",
+   "detail": "2cecfb2"
+  },
+  {
+   "id": "ci:clima-capitais:51815660160",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-25T16:36:55Z",
+   "endAt": "2026-12-25T16:37:39Z",
+   "title": "pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/51815660160",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "commit:clima-capitais:2cecfb2a39d9d66667a1fcb6601e94944776f872",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-25T16:36:49Z",
+   "title": "data: snapshot 2026-12-24 (675 rows, 18 checks passed)",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/2cecfb2a39d9d66667a1fcb6601e94944776f872",
+   "detail": "2cecfb2"
+  },
+  {
+   "id": "ci:clima-capitais:51815599299",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-25T16:36:25Z",
+   "endAt": "2026-12-25T16:36:54Z",
+   "title": "daily",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/51815599299",
+   "status": "success",
+   "detail": "daily"
+  },
+  {
+   "id": "deploy:clima-capitais:8825271021",
+   "kind": "deploy",
+   "repo": "clima-capitais",
+   "at": "2026-12-24T16:31:47Z",
+   "endAt": "2026-12-25T16:37:41Z",
+   "title": "github-pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais",
+   "status": "success",
+   "detail": "436a5d4"
+  },
+  {
+   "id": "ci:clima-capitais:51625357328",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-24T16:31:16Z",
+   "endAt": "2026-12-24T16:32:09Z",
+   "title": "pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/51625357328",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "commit:clima-capitais:436a5d446b59e22475ac45e14a9ead320cee77e4",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-24T16:31:09Z",
+   "title": "data: snapshot 2026-12-23 (675 rows, 18 checks passed)",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/436a5d446b59e22475ac45e14a9ead320cee77e4",
+   "detail": "436a5d4"
+  },
+  {
+   "id": "ci:clima-capitais:51625281819",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-24T16:30:49Z",
+   "endAt": "2026-12-24T16:31:14Z",
+   "title": "daily",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/51625281819",
+   "status": "success",
+   "detail": "daily"
+  },
+  {
+   "id": "deploy:clima-capitais:8797208542",
+   "kind": "deploy",
+   "repo": "clima-capitais",
+   "at": "2026-12-23T16:40:02Z",
+   "endAt": "2026-12-24T16:32:10Z",
+   "title": "github-pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais",
+   "status": "success",
+   "detail": "00bbd4f"
+  },
+  {
+   "id": "ci:clima-capitais:51384329051",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-23T16:39:40Z",
+   "endAt": "2026-12-23T16:40:19Z",
+   "title": "pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/51384329051",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "commit:clima-capitais:00bbd4ff6f3fc510ce1ab08419c457172c0bf751",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-23T16:39:32Z",
+   "title": "data: snapshot 2026-12-22 (675 rows, 18 checks passed)",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/00bbd4ff6f3fc510ce1ab08419c457172c0bf751",
+   "detail": "00bbd4f"
+  },
+  {
+   "id": "ci:clima-capitais:51384237630",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-23T16:39:13Z",
+   "endAt": "2026-12-23T16:39:36Z",
+   "title": "daily",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/51384237630",
+   "status": "success",
+   "detail": "daily"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8794954638",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T15:15:10Z",
+   "endAt": "2026-12-23T15:15:10Z",
+   "title": "Production",
+   "url": "https://rodrigogomesdev-btty2zqec-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "112499b"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:112499bf12fe1a0b385a42c3894c47a6fa425c7b",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T15:14:34Z",
+   "title": "Prefetch hobby project pages so their animation never waits (#48)",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/112499bf12fe1a0b385a42c3894c47a6fa425c7b",
+   "detail": "112499b"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:48",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T15:14:34Z",
+   "title": "Prefetch hobby project pages",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/48",
+   "detail": "#48"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8794933234",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T15:14:20Z",
+   "endAt": "2026-12-23T15:14:21Z",
+   "title": "Preview",
+   "url": "https://rodrigogomesdev-6n1wpst2i-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "cef8497"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:48",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T15:13:52Z",
+   "title": "Prefetch hobby project pages",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/48",
+   "detail": "#48"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8794857004",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T15:11:28Z",
+   "endAt": "2026-12-23T15:11:28Z",
+   "title": "Production",
+   "url": "https://rodrigogomesdev-r7xih5ejk-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "3cdadad"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:47",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T15:10:57Z",
+   "title": "Hobby projects open with their own animation",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/47",
+   "detail": "#47"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:3cdadad4327b4c653530dedc32908425d7f916e9",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T15:10:56Z",
+   "title": "Open each hobby project with its own animation: ink dots, holographic…",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/3cdadad4327b4c653530dedc32908425d7f916e9",
+   "detail": "3cdadad"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8794837408",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T15:10:44Z",
+   "endAt": "2026-12-23T15:10:45Z",
+   "title": "Preview",
+   "url": "https://rodrigogomesdev-9h6nf0kcr-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "dc2b8bc"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:47",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T15:10:15Z",
+   "title": "Hobby projects open with their own animation",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/47",
+   "detail": "#47"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8781343803",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T05:08:12Z",
+   "endAt": "2026-12-23T05:08:13Z",
+   "title": "Production",
+   "url": "https://rodrigogomesdev-95t3i38ib-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "f83c73d"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:f83c73dfa8d65c3dc65291ea81c1bb29b36c5356",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T05:07:42Z",
+   "title": "Add Toca to the hobby page with a glass scene on its own wall (#46)",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/f83c73dfa8d65c3dc65291ea81c1bb29b36c5356",
+   "detail": "f83c73d"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:46",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T05:07:42Z",
+   "title": "Toca on the hobby page",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/46",
+   "detail": "#46"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8781328201",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T05:07:20Z",
+   "endAt": "2026-12-23T05:07:20Z",
+   "title": "Preview",
+   "url": "https://rodrigogomesdev-55giomzpg-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "858e0d1"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:46",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T05:06:51Z",
+   "title": "Toca on the hobby page",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/46",
+   "detail": "#46"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8780532860",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T04:20:34Z",
+   "endAt": "2026-12-23T04:20:34Z",
+   "title": "Production",
+   "url": "https://rodrigogomesdev-c7zjn5a77-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "3cfe72d"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:45",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T04:20:07Z",
+   "title": "Print Terrassic's background with worn ink dots",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/45",
+   "detail": "#45"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:3cfe72d460f575808f14ea5f791b44b693a0ca32",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T04:20:06Z",
+   "title": "Print Terrassic's background with worn ink dots (#45)",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/3cfe72d460f575808f14ea5f791b44b693a0ca32",
+   "detail": "3cfe72d"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8780505453",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T04:19:05Z",
+   "endAt": "2026-12-23T04:19:06Z",
+   "title": "Preview",
+   "url": "https://rodrigogomesdev-2p846nya1-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "770794e"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:45",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T04:18:40Z",
+   "title": "Print Terrassic's background with worn ink dots",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/45",
+   "detail": "#45"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8777770918",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T01:47:19Z",
+   "endAt": "2026-12-23T01:47:20Z",
+   "title": "Production",
+   "url": "https://rodrigogomesdev-i1l3gx8ps-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "cabe98a"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:44",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T01:46:46Z",
+   "title": "Give hobby projects their own page look and publish every card",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/44",
+   "detail": "#44"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:cabe98a76fb4f99df66fd95a4b3ff9900f2d1b3c",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T01:46:45Z",
+   "title": "Give hobby projects their own page look and publish every card (#44)",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/cabe98a76fb4f99df66fd95a4b3ff9900f2d1b3c",
+   "detail": "cabe98a"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8777743178",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T01:45:47Z",
+   "endAt": "2026-12-23T01:45:48Z",
+   "title": "Preview",
+   "url": "https://rodrigogomesdev-1jj4irtsw-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "ec27a00"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8777591751",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T01:37:23Z",
+   "endAt": "2026-12-23T01:37:23Z",
+   "title": "Preview",
+   "url": "https://rodrigogomesdev-5ytit6ldg-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "35a71bf"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:44",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T01:36:59Z",
+   "title": "Give hobby projects their own page look and publish every card",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/44",
+   "detail": "#44"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8777286526",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T01:20:36Z",
+   "endAt": "2026-12-23T01:20:36Z",
+   "title": "Production",
+   "url": "https://rodrigogomesdev-hlwsz3rqo-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "df48151"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:43",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T01:20:09Z",
+   "title": "Let visitors flip through all sixteen packs",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/43",
+   "detail": "#43"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:df48151b0463223284ce411b7bb97ecb26de5324",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T01:20:08Z",
+   "title": "Let visitors flip through all sixteen packs (#43)",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/df48151b0463223284ce411b7bb97ecb26de5324",
+   "detail": "df48151"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8777264937",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T01:19:31Z",
+   "endAt": "2026-12-23T01:19:31Z",
+   "title": "Preview",
+   "url": "https://rodrigogomesdev-eia56wtux-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "96b4c8f"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:43",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T01:19:07Z",
+   "title": "Let visitors flip through all sixteen packs",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/43",
+   "detail": "#43"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8776862696",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T00:58:22Z",
+   "endAt": "2026-12-23T00:58:22Z",
+   "title": "Production",
+   "url": "https://rodrigogomesdev-2ccc7u6jv-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "374feab"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:42",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T00:57:48Z",
+   "title": "Give each hobby project its own scene",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/42",
+   "detail": "#42"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8776842344",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T00:57:18Z",
+   "endAt": "2026-12-23T00:57:18Z",
+   "title": "Preview",
+   "url": "https://rodrigogomesdev-b7896app3-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "468e317"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:42",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T00:56:49Z",
+   "title": "Give each hobby project its own scene",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/42",
+   "detail": "#42"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:468e3171b67bffcf898cd722a77dce72c105626b",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T00:56:44Z",
+   "title": "Give each hobby project its own scene",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/468e3171b67bffcf898cd722a77dce72c105626b",
+   "detail": "468e317"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8776221239",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T00:26:08Z",
+   "endAt": "2026-12-23T00:26:09Z",
+   "title": "Production",
+   "url": "https://rodrigogomesdev-gt1v9aarg-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "c3f5ab3"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:41",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T00:25:41Z",
+   "title": "Add the My Little Pony TCG to the hobby page",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/41",
+   "detail": "#41"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8776181484",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T00:24:01Z",
+   "endAt": "2026-12-23T00:24:01Z",
+   "title": "Preview",
+   "url": "https://rodrigogomesdev-gezbo6gdy-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "eae92b3"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:41",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T00:23:35Z",
+   "title": "Add the My Little Pony TCG to the hobby page",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/41",
+   "detail": "#41"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:eae92b3e9ec7d2f468efa99499338c37fdcd9032",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-23T00:23:27Z",
+   "title": "Add the My Little Pony TCG to the hobby page",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/eae92b3e9ec7d2f468efa99499338c37fdcd9032",
+   "detail": "eae92b3"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8774551639",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-22T23:02:49Z",
+   "endAt": "2026-12-22T23:02:49Z",
+   "title": "Production",
+   "url": "https://rodrigogomesdev-n09ob1t66-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "b86c993"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:40",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-22T23:02:17Z",
+   "title": "Add a hobby page with Terrassic",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/40",
+   "detail": "#40"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8774533421",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-22T23:02:00Z",
+   "endAt": "2026-12-22T23:02:01Z",
+   "title": "Preview",
+   "url": "https://rodrigogomesdev-a4vx74nye-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "efe1121"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:efe1121b234486a9bf7da53969538c13a21d07e1",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-22T23:01:35Z",
+   "title": "Rename the hobby page",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/efe1121b234486a9bf7da53969538c13a21d07e1",
+   "detail": "efe1121"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8774509247",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-22T23:00:57Z",
+   "endAt": "2026-12-22T23:00:57Z",
+   "title": "Preview",
+   "url": "https://rodrigogomesdev-30ns8eih4-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "2c72256"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:2c722566c4a3cf2ba196ff0fabf60274c4e03d0d",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-22T23:00:22Z",
+   "title": "Move hobby projects to their own page behind a quiet link",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/2c722566c4a3cf2ba196ff0fabf60274c4e03d0d",
+   "detail": "2c72256"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8774472170",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-22T22:59:13Z",
+   "endAt": "2026-12-22T22:59:13Z",
+   "title": "Preview",
+   "url": "https://rodrigogomesdev-ougas00ly-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "470eb1e"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:470eb1eaebe1a0f650c8f965a678f78f15338ee0",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-22T22:58:45Z",
+   "title": "Use Terrassic's current art and link its CurseForge page",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/470eb1eaebe1a0f650c8f965a678f78f15338ee0",
+   "detail": "470eb1e"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8774427411",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-22T22:56:58Z",
+   "endAt": "2026-12-22T22:56:58Z",
+   "title": "Preview",
+   "url": "https://rodrigogomesdev-raza7y1st-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "a7e6af8"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:40",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-22T22:56:34Z",
+   "title": "Add a hobby page with Terrassic",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/40",
+   "detail": "#40"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:a7e6af81854f26fbab64e2f2d22a11402a30c2ef",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-22T22:56:29Z",
+   "title": "Add Terrassic, the dinosaur mod, to the projects",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/a7e6af81854f26fbab64e2f2d22a11402a30c2ef",
+   "detail": "a7e6af8"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8773991273",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-22T22:36:18Z",
+   "endAt": "2026-12-22T22:36:18Z",
+   "title": "Production",
+   "url": "https://rodrigogomesdev-lseyf3f5n-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "5f03321"
+  },
+  {
+   "id": "commit:RodrigoGomesDev:f5d8ae8598ad3ad80b1439074284b6ceb95330c3",
+   "kind": "commit",
+   "repo": "RodrigoGomesDev",
+   "at": "2026-12-22T22:35:59Z",
+   "title": "Mention twinboard's live sync",
+   "url": "https://github.com/RodrigoGomesDev/RodrigoGomesDev/commit/f5d8ae8598ad3ad80b1439074284b6ceb95330c3",
+   "detail": "f5d8ae8"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:39",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-22T22:35:52Z",
+   "title": "Describe twinboard's live sync",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/39",
+   "detail": "#39"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8773977640",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-22T22:35:41Z",
+   "endAt": "2026-12-22T22:35:42Z",
+   "title": "Preview",
+   "url": "https://rodrigogomesdev-gzq1xh8k1-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "fd94d19"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:39",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-22T22:35:20Z",
+   "title": "Describe twinboard's live sync",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/39",
+   "detail": "#39"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:fd94d19fbb8171dd3524c0d52111b11940d731ef",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-22T22:32:56Z",
+   "title": "Describe twinboard's live sync",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/fd94d19fbb8171dd3524c0d52111b11940d731ef",
+   "detail": "fd94d19"
+  },
+  {
+   "id": "deploy:clima-capitais:8765126915",
+   "kind": "deploy",
+   "repo": "clima-capitais",
+   "at": "2026-12-22T16:48:36Z",
+   "endAt": "2026-12-23T16:40:24Z",
+   "title": "github-pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais",
+   "status": "success",
+   "detail": "245745a"
+  },
+  {
+   "id": "ci:clima-capitais:51114235248",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-22T16:48:15Z",
+   "endAt": "2026-12-22T16:48:58Z",
+   "title": "pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/51114235248",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "commit:clima-capitais:245745a5ce9f64d6d1068951695f7bc20af26176",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-22T16:48:07Z",
+   "title": "data: snapshot 2026-12-21 (675 rows, 18 checks passed)",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/245745a5ce9f64d6d1068951695f7bc20af26176",
+   "detail": "245745a"
+  },
+  {
+   "id": "ci:clima-capitais:51114134124",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-22T16:47:47Z",
+   "endAt": "2026-12-22T16:48:11Z",
+   "title": "daily",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/51114134124",
+   "status": "success",
+   "detail": "daily"
+  },
+  {
+   "id": "commit:kov:6a4be5362ade43953afd8e5e6f8eb0f747f4e1a3",
+   "kind": "commit",
+   "repo": "kov",
+   "at": "2026-12-22T01:29:21Z",
+   "title": "Merge upstream/main into Kov: last sync with T3 Code",
+   "url": "https://github.com/RodrigoGomesDev/kov/commit/6a4be5362ade43953afd8e5e6f8eb0f747f4e1a3",
+   "detail": "6a4be53"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8739630398",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T21:28:48Z",
+   "endAt": "2026-12-21T21:28:49Z",
+   "title": "Production",
+   "url": "https://rodrigogomesdev-pigii9v1t-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "997c52f"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:38",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T21:28:21Z",
+   "title": "twinboard: project card and page",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/38",
+   "detail": "#38"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8739611148",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T21:28:02Z",
+   "endAt": "2026-12-21T21:28:02Z",
+   "title": "Preview",
+   "url": "https://rodrigogomesdev-kw74flhdp-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "251d7e0"
+  },
+  {
+   "id": "commit:RodrigoGomesDev:5fb56b95014762a8e9c412c8debec4f8aa1e1ca7",
+   "kind": "commit",
+   "repo": "RodrigoGomesDev",
+   "at": "2026-12-21T21:27:52Z",
+   "title": "Add twinboard to featured projects",
+   "url": "https://github.com/RodrigoGomesDev/RodrigoGomesDev/commit/5fb56b95014762a8e9c412c8debec4f8aa1e1ca7",
+   "detail": "5fb56b9"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:38",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T21:27:40Z",
+   "title": "twinboard: project card and page",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/38",
+   "detail": "#38"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:251d7e05831faa3439558a78bcac5eb956adf6bb",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T21:27:35Z",
+   "title": "twinboard: project card and page in pt and en",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/251d7e05831faa3439558a78bcac5eb956adf6bb",
+   "detail": "251d7e0"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8739130056",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T21:07:40Z",
+   "endAt": "2026-12-21T21:07:41Z",
+   "title": "Production",
+   "url": "https://rodrigogomesdev-8ptfgykoy-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "eafc86c"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:37",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T21:07:16Z",
+   "title": "CV PDF that text extractors read in order",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/37",
+   "detail": "#37"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8739113634",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T21:06:58Z",
+   "endAt": "2026-12-21T21:06:59Z",
+   "title": "Preview",
+   "url": "https://rodrigogomesdev-zaw5e64wf-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "de1c891"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:37",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T21:06:34Z",
+   "title": "CV PDF that text extractors read in order",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/37",
+   "detail": "#37"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:de1c891c363a65ee916b6db66cea5475ab13db6b",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T21:06:30Z",
+   "title": "CV PDF: keep each role, company and period in one line of text",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/de1c891c363a65ee916b6db66cea5475ab13db6b",
+   "detail": "de1c891"
+  },
+  {
+   "id": "ci:workbench:50883004250",
+   "kind": "ci",
+   "repo": "workbench",
+   "at": "2026-12-21T19:40:40Z",
+   "endAt": "2026-12-21T19:41:06Z",
+   "title": "Merge pull request #3 from RodrigoGomesDev/live-badge",
+   "url": "https://github.com/RodrigoGomesDev/workbench/actions/runs/50883004250",
+   "status": "success",
+   "detail": "ci"
+  },
+  {
+   "id": "ci:workbench:50883004348",
+   "kind": "ci",
+   "repo": "workbench",
+   "at": "2026-12-21T19:40:40Z",
+   "endAt": "2026-12-21T19:41:21Z",
+   "title": "Merge pull request #3 from RodrigoGomesDev/live-badge",
+   "url": "https://github.com/RodrigoGomesDev/workbench/actions/runs/50883004348",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "pr_merged:workbench:3",
+   "kind": "pr_merged",
+   "repo": "workbench",
+   "at": "2026-12-21T19:40:38Z",
+   "title": "Keep the header live while the events API answers",
+   "url": "https://github.com/RodrigoGomesDev/workbench/pull/3",
+   "detail": "#3"
+  },
+  {
+   "id": "ci:workbench:50882866408",
+   "kind": "ci",
+   "repo": "workbench",
+   "at": "2026-12-21T19:39:56Z",
+   "endAt": "2026-12-21T19:40:23Z",
+   "title": "Keep the header live while the events API answers",
+   "url": "https://github.com/RodrigoGomesDev/workbench/actions/runs/50882866408",
+   "status": "success",
+   "detail": "ci"
+  },
+  {
+   "id": "pr_opened:workbench:3",
+   "kind": "pr_opened",
+   "repo": "workbench",
+   "at": "2026-12-21T19:39:52Z",
+   "title": "Keep the header live while the events API answers",
+   "url": "https://github.com/RodrigoGomesDev/workbench/pull/3",
+   "detail": "#3"
+  },
+  {
+   "id": "commit:workbench:2a91ede475260ed3f8540c693ee6938007fe85be",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T19:39:48Z",
+   "title": "Keep the header live while the events API answers",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/2a91ede475260ed3f8540c693ee6938007fe85be",
+   "detail": "2a91ede"
+  },
+  {
+   "id": "deploy:clima-capitais:8736197045",
+   "kind": "deploy",
+   "repo": "clima-capitais",
+   "at": "2026-12-21T18:59:24Z",
+   "endAt": "2026-12-22T16:49:00Z",
+   "title": "github-pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais",
+   "status": "success",
+   "detail": "696077f"
+  },
+  {
+   "id": "ci:clima-capitais:50875194893",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-21T18:59:01Z",
+   "endAt": "2026-12-21T18:59:48Z",
+   "title": "pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50875194893",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "commit:clima-capitais:696077fa4c016204d5f716ce01376d751e762ba8",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-21T18:58:53Z",
+   "title": "data: snapshot 2026-12-20 (675 rows, 18 checks passed)",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/696077fa4c016204d5f716ce01376d751e762ba8",
+   "detail": "696077f"
+  },
+  {
+   "id": "ci:clima-capitais:50875109433",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-21T18:58:32Z",
+   "endAt": "2026-12-21T18:58:58Z",
+   "title": "daily",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50875109433",
+   "status": "success",
+   "detail": "daily"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8715408059",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T02:04:24Z",
+   "endAt": "2026-12-21T02:04:24Z",
+   "title": "Production",
+   "url": "https://rodrigogomesdev-qzfykbcuw-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "26c6f17"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:36",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T02:04:02Z",
+   "title": "workbench: terminal screenshot and copy",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/36",
+   "detail": "#36"
+  },
+  {
+   "id": "deploy:rodrigogomesdev.com:8715341536",
+   "kind": "deploy",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T01:59:50Z",
+   "endAt": "2026-12-21T01:59:50Z",
+   "title": "Preview",
+   "url": "https://rodrigogomesdev-pak0ajkvd-rodrigogomesdevs-projects.vercel.app",
+   "status": "success",
+   "detail": "4a4c0c5"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:4a4c0c5744c3a05a4cbad5ffb7b97030acecdfce",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T01:59:26Z",
+   "title": "workbench: terminal screenshot and copy",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/4a4c0c5744c3a05a4cbad5ffb7b97030acecdfce",
+   "detail": "4a4c0c5"
+  },
+  {
+   "id": "ci:workbench:50710843474",
+   "kind": "ci",
+   "repo": "workbench",
+   "at": "2026-12-21T01:57:01Z",
+   "endAt": "2026-12-21T01:57:46Z",
+   "title": "Merge pull request #2 from RodrigoGomesDev/terminal",
+   "url": "https://github.com/RodrigoGomesDev/workbench/actions/runs/50710843474",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "ci:workbench:50710843494",
+   "kind": "ci",
+   "repo": "workbench",
+   "at": "2026-12-21T01:57:01Z",
+   "endAt": "2026-12-21T01:57:36Z",
+   "title": "Merge pull request #2 from RodrigoGomesDev/terminal",
+   "url": "https://github.com/RodrigoGomesDev/workbench/actions/runs/50710843494",
+   "status": "success",
+   "detail": "ci"
+  },
+  {
+   "id": "pr_merged:workbench:2",
+   "kind": "pr_merged",
+   "repo": "workbench",
+   "at": "2026-12-21T01:56:59Z",
+   "title": "Terminal view",
+   "url": "https://github.com/RodrigoGomesDev/workbench/pull/2",
+   "detail": "#2"
+  },
+  {
+   "id": "ci:workbench:50710773105",
+   "kind": "ci",
+   "repo": "workbench",
+   "at": "2026-12-21T01:56:20Z",
+   "endAt": "2026-12-21T01:56:47Z",
+   "title": "Terminal view",
+   "url": "https://github.com/RodrigoGomesDev/workbench/actions/runs/50710773105",
+   "status": "success",
+   "detail": "ci"
+  },
+  {
+   "id": "pr_opened:workbench:2",
+   "kind": "pr_opened",
+   "repo": "workbench",
+   "at": "2026-12-21T01:56:16Z",
+   "title": "Terminal view",
+   "url": "https://github.com/RodrigoGomesDev/workbench/pull/2",
+   "detail": "#2"
+  },
+  {
+   "id": "commit:workbench:d0a96f8747e430b233d41821ab026fbac3e4fc3a",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T01:56:12Z",
+   "title": "README: the terminal view, its keys and how the screen is drawn",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/d0a96f8747e430b233d41821ab026fbac3e4fc3a",
+   "detail": "d0a96f8"
+  },
+  {
+   "id": "commit:workbench:f88717a1ce38a2a7a9c5ad829e670ca968bede4d",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T01:55:57Z",
+   "title": "Terminal page: text grid, keyboard and mouse",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/f88717a1ce38a2a7a9c5ad829e670ca968bede4d",
+   "detail": "f88717a"
+  },
+  {
+   "id": "commit:workbench:d15bd8b8c484d4a08892a9b846f4557f17171af7",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T01:55:56Z",
+   "title": "Compose the page as a terminal screen",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/d15bd8b8c484d4a08892a9b846f4557f17171af7",
+   "detail": "d15bd8b"
+  },
+  {
+   "id": "commit:workbench:206b83d430715db6a9ea53c793ee224fb4d8fbb3",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T01:49:38Z",
+   "title": "Text grid helpers for a terminal view",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/206b83d430715db6a9ea53c793ee224fb4d8fbb3",
+   "detail": "206b83d"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:36",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T01:01:39Z",
+   "title": "workbench: terminal screenshot and copy",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/36",
+   "detail": "#36"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:589bbc1dbb93d24f32e45e29fb713983332e83b8",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T01:01:34Z",
+   "title": "workbench: new strip board screenshot and copy",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/589bbc1dbb93d24f32e45e29fb713983332e83b8",
+   "detail": "589bbc1"
+  },
+  {
+   "id": "ci:workbench:50703989137",
+   "kind": "ci",
+   "repo": "workbench",
+   "at": "2026-12-21T00:55:07Z",
+   "endAt": "2026-12-21T00:55:45Z",
+   "title": "Merge pull request #1 from RodrigoGomesDev/atc-strip-board",
+   "url": "https://github.com/RodrigoGomesDev/workbench/actions/runs/50703989137",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "ci:workbench:50703989138",
+   "kind": "ci",
+   "repo": "workbench",
+   "at": "2026-12-21T00:55:07Z",
+   "endAt": "2026-12-21T00:55:49Z",
+   "title": "Merge pull request #1 from RodrigoGomesDev/atc-strip-board",
+   "url": "https://github.com/RodrigoGomesDev/workbench/actions/runs/50703989138",
+   "status": "success",
+   "detail": "ci"
+  },
+  {
+   "id": "pr_merged:workbench:1",
+   "kind": "pr_merged",
+   "repo": "workbench",
+   "at": "2026-12-21T00:55:05Z",
+   "title": "Air traffic control strip board",
+   "url": "https://github.com/RodrigoGomesDev/workbench/pull/1",
+   "detail": "#1"
+  },
+  {
+   "id": "ci:workbench:50703864498",
+   "kind": "ci",
+   "repo": "workbench",
+   "at": "2026-12-21T00:53:58Z",
+   "endAt": "2026-12-21T00:54:19Z",
+   "title": "Air traffic control strip board",
+   "url": "https://github.com/RodrigoGomesDev/workbench/actions/runs/50703864498",
+   "status": "success",
+   "detail": "ci"
+  },
+  {
+   "id": "pr_opened:workbench:1",
+   "kind": "pr_opened",
+   "repo": "workbench",
+   "at": "2026-12-21T00:53:54Z",
+   "title": "Air traffic control strip board",
+   "url": "https://github.com/RodrigoGomesDev/workbench/pull/1",
+   "detail": "#1"
+  },
+  {
+   "id": "commit:workbench:0f428d60230a67e747218f0b4e4eb29c66fd9971",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T00:53:51Z",
+   "title": "README: the strip board look and how the replay prints strips",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/0f428d60230a67e747218f0b4e4eb29c66fd9971",
+   "detail": "0f428d6"
+  },
+  {
+   "id": "commit:workbench:0f5a77ff87eed1340133ffae779c93e37b093fe3",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T00:53:37Z",
+   "title": "Replay prints strips into one bay per repo",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/0f5a77ff87eed1340133ffae779c93e37b093fe3",
+   "detail": "0f5a77f"
+  },
+  {
+   "id": "commit:workbench:32525e74fef568b325867dcf6ca951241018aaf2",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T00:49:57Z",
+   "title": "Radar scope, tower clock and a Now board with bays",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/32525e74fef568b325867dcf6ca951241018aaf2",
+   "detail": "32525e7"
+  },
+  {
+   "id": "commit:workbench:d00cadbbf5995e3be1a6006543b80a145cd6513d",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T00:48:41Z",
+   "title": "Flight strips in the log",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/d00cadbbf5995e3be1a6006543b80a145cd6513d",
+   "detail": "d00cadb"
+  },
+  {
+   "id": "commit:workbench:9a1dd89121d7767b095563d0eac8ee2c0efb9485",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T00:47:20Z",
+   "title": "Grease-pencil status marks",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/9a1dd89121d7767b095563d0eac8ee2c0efb9485",
+   "detail": "9a1dd89"
+  },
+  {
+   "id": "commit:workbench:9da846b7186c12c42c22e49dcf94436acded2475",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T00:46:51Z",
+   "title": "Four-letter callsign per repo",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/9da846b7186c12c42c22e49dcf94436acded2475",
+   "detail": "9da846b"
+  },
+  {
+   "id": "commit:workbench:062b02e0f11f92f6b1512eac0513a84218a475a2",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T00:46:38Z",
+   "title": "Console tokens and B612 fonts",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/062b02e0f11f92f6b1512eac0513a84218a475a2",
+   "detail": "062b02e"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:35",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T00:30:07Z",
+   "title": "Add workbench to projects",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/35",
+   "detail": "#35"
+  },
+  {
+   "id": "commit:RodrigoGomesDev:a82ecd2c16ebbe8c3b966b968518ed6ded43b06a",
+   "kind": "commit",
+   "repo": "RodrigoGomesDev",
+   "at": "2026-12-21T00:29:46Z",
+   "title": "Add workbench to featured projects",
+   "url": "https://github.com/RodrigoGomesDev/RodrigoGomesDev/commit/a82ecd2c16ebbe8c3b966b968518ed6ded43b06a",
+   "detail": "a82ecd2"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:35",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T00:29:32Z",
+   "title": "Add workbench to projects",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/35",
+   "detail": "#35"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:67ff0d9b3ee4df9b6abd02b8384fcc77137fa886",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-21T00:29:27Z",
+   "title": "Add workbench to projects, with its page in pt and en",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/67ff0d9b3ee4df9b6abd02b8384fcc77137fa886",
+   "detail": "67ff0d9"
+  },
+  {
+   "id": "ci:workbench:50700850169",
+   "kind": "ci",
+   "repo": "workbench",
+   "at": "2026-12-21T00:26:37Z",
+   "endAt": "2026-12-21T00:27:14Z",
+   "title": "Collect again when ci or pages finish instead of on push",
+   "url": "https://github.com/RodrigoGomesDev/workbench/actions/runs/50700850169",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "ci:workbench:50700850281",
+   "kind": "ci",
+   "repo": "workbench",
+   "at": "2026-12-21T00:26:37Z",
+   "endAt": "2026-12-21T00:27:09Z",
+   "title": "Collect again when ci or pages finish instead of on push",
+   "url": "https://github.com/RodrigoGomesDev/workbench/actions/runs/50700850281",
+   "status": "success",
+   "detail": "ci"
+  },
+  {
+   "id": "commit:workbench:043145c0cb395abb045990908be71360c70517dc",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T00:26:33Z",
+   "title": "Collect again when ci or pages finish instead of on push",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/043145c0cb395abb045990908be71360c70517dc",
+   "detail": "043145c"
+  },
+  {
+   "id": "ci:workbench:50700265163",
+   "kind": "ci",
+   "repo": "workbench",
+   "at": "2026-12-21T00:21:09Z",
+   "endAt": "2026-12-21T00:21:53Z",
+   "title": "README: what the page shows, how the collector and the replay work, h…",
+   "url": "https://github.com/RodrigoGomesDev/workbench/actions/runs/50700265163",
+   "status": "success",
+   "detail": "ci"
+  },
+  {
+   "id": "ci:workbench:50700265277",
+   "kind": "ci",
+   "repo": "workbench",
+   "at": "2026-12-21T00:21:09Z",
+   "endAt": "2026-12-21T00:22:17Z",
+   "title": "README: what the page shows, how the collector and the replay work, h…",
+   "url": "https://github.com/RodrigoGomesDev/workbench/actions/runs/50700265277",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "commit:workbench:b0b449ccf7f807f758c870b4450da34fe5f91709",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T00:20:56Z",
+   "title": "README: what the page shows, how the collector and the replay work, h…",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/b0b449ccf7f807f758c870b4450da34fe5f91709",
+   "detail": "b0b449c"
+  },
+  {
+   "id": "commit:workbench:0ecfaf749dedf0721ed1f9e6db89ac7fa1463df6",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T00:20:38Z",
+   "title": "CI, Pages deploy, and a collector that publishes the feed every 10 mi…",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/0ecfaf749dedf0721ed1f9e6db89ac7fa1463df6",
+   "detail": "0ecfaf7"
+  },
+  {
+   "id": "commit:workbench:a43414900d224da08ac4d1bd9954c8e0bb7b88dc",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T00:20:38Z",
+   "title": "Hide every run of the page's own collector, not only the scheduled ones",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/a43414900d224da08ac4d1bd9954c8e0bb7b88dc",
+   "detail": "a434149"
+  },
+  {
+   "id": "commit:workbench:57f5ddfca6156161ca48f570a3905e37e4fb5628",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T00:20:11Z",
+   "title": "Call the project workbench, in English like the other repos",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/57f5ddfca6156161ca48f570a3905e37e4fb5628",
+   "detail": "57f5ddf"
+  },
+  {
+   "id": "commit:workbench:874506371eff38ec7f80d5ab49aa385bdbbc4177",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T00:20:11Z",
+   "title": "Page: live signal, what is running now, replay of the day and the log…",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/874506371eff38ec7f80d5ab49aa385bdbbc4177",
+   "detail": "8745063"
+  },
+  {
+   "id": "commit:workbench:50dd17ccda9d9ea13cc7d18d6e9ba056657bd542",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T00:14:53Z",
+   "title": "Merge public events newer than the feed, so pushes show up before the…",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/50dd17ccda9d9ea13cc7d18d6e9ba056657bd542",
+   "detail": "50dd17c"
+  },
+  {
+   "id": "commit:workbench:e169ec557570b2fd1f8daa2860e2599acb16d97d",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T00:14:53Z",
+   "title": "Replay model: one lane per repo, a day of events played in 60 seconds",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/e169ec557570b2fd1f8daa2860e2599acb16d97d",
+   "detail": "e169ec5"
+  },
+  {
+   "id": "commit:workbench:a8c545be39d59582c99820603584c08c7e29d99e",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T00:13:56Z",
+   "title": "Collector: one GraphQL query for every repo plus Actions runs over RE…",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/a8c545be39d59582c99820603584c08c7e29d99e",
+   "detail": "a8c545b"
+  },
+  {
+   "id": "commit:workbench:7507e5e664d8959e1dca9582fed94db1b1bfead2",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T00:13:15Z",
+   "title": "Normalize commits, pull requests, deploys and CI runs into one event …",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/7507e5e664d8959e1dca9582fed94db1b1bfead2",
+   "detail": "7507e5e"
+  },
+  {
+   "id": "commit:workbench:ee54888b01de74ffe2f3377cdd80833ad4ac7238",
+   "kind": "commit",
+   "repo": "workbench",
+   "at": "2026-12-21T00:12:11Z",
+   "title": "Event model and São Paulo day math shared by the collector and the page",
+   "url": "https://github.com/RodrigoGomesDev/workbench/commit/ee54888b01de74ffe2f3377cdd80833ad4ac7238",
+   "detail": "ee54888"
+  },
+  {
+   "id": "deploy:clima-capitais:8713507470",
+   "kind": "deploy",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T23:42:44Z",
+   "endAt": "2026-12-21T18:59:50Z",
+   "title": "github-pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais",
+   "status": "success",
+   "detail": "b51a07c"
+  },
+  {
+   "id": "ci:clima-capitais:50696227013",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T23:42:22Z",
+   "endAt": "2026-12-20T23:42:59Z",
+   "title": "Merge pull request #3 from RodrigoGomesDev/dashboard-freshness-line",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50696227013",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "ci:clima-capitais:50696227059",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T23:42:22Z",
+   "endAt": "2026-12-20T23:42:52Z",
+   "title": "Merge pull request #3 from RodrigoGomesDev/dashboard-freshness-line",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50696227059",
+   "status": "success",
+   "detail": "ci"
+  },
+  {
+   "id": "pr_merged:clima-capitais:3",
+   "kind": "pr_merged",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T23:42:19Z",
+   "title": "Data freshness line in the dashboard masthead",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/pull/3",
+   "detail": "#3"
+  },
+  {
+   "id": "ci:clima-capitais:50696146539",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T23:41:36Z",
+   "endAt": "2026-12-20T23:42:02Z",
+   "title": "Data freshness line in the dashboard masthead",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50696146539",
+   "status": "success",
+   "detail": "ci"
+  },
+  {
+   "id": "pr_opened:clima-capitais:3",
+   "kind": "pr_opened",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T23:41:33Z",
+   "title": "Data freshness line in the dashboard masthead",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/pull/3",
+   "detail": "#3"
+  },
+  {
+   "id": "commit:clima-capitais:2f6cbffa5896e06bc97dd96a4c11470a0e3e3f64",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T23:41:29Z",
+   "title": "Docs: the dashboard masthead shows the data freshness and delay",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/2f6cbffa5896e06bc97dd96a4c11470a0e3e3f64",
+   "detail": "2f6cbff"
+  },
+  {
+   "id": "commit:clima-capitais:85585ddf3436043592bddb3a0d3a25eca4f1ee09",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T23:41:19Z",
+   "title": "Show the data freshness line in the dashboard masthead",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/85585ddf3436043592bddb3a0d3a25eca4f1ee09",
+   "detail": "85585dd"
+  },
+  {
+   "id": "commit:clima-capitais:2828ee3d29eab7665c3bac0a7ec0fa07bd23deca",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T23:40:40Z",
+   "title": "Compute how many days the lake is behind the daily schedule",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/2828ee3d29eab7665c3bac0a7ec0fa07bd23deca",
+   "detail": "2828ee3"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:34",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T20:56:03Z",
+   "title": "Move Kov into the projects carousel",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/34",
+   "detail": "#34"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:34",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T20:54:41Z",
+   "title": "Move Kov into the projects carousel",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/34",
+   "detail": "#34"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:fd9e8852fbc4adfbd1fe1319b10257af3f60ea28",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T20:54:37Z",
+   "title": "Move Kov into the projects carousel as the first card",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/fd9e8852fbc4adfbd1fe1319b10257af3f60ea28",
+   "detail": "fd9e885"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:33",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T20:14:50Z",
+   "title": "Simplify contract wording in experience and summary",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/33",
+   "detail": "#33"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:33",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T20:13:42Z",
+   "title": "Simplify contract wording in experience and summary",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/33",
+   "detail": "#33"
+  },
+  {
+   "id": "commit:RodrigoGomesDev:7978b3118f297071613c2fffca49ab5b64d69443",
+   "kind": "commit",
+   "repo": "RodrigoGomesDev",
+   "at": "2026-12-20T20:13:36Z",
+   "title": "Simplify contract wording",
+   "url": "https://github.com/RodrigoGomesDev/RodrigoGomesDev/commit/7978b3118f297071613c2fffca49ab5b64d69443",
+   "detail": "7978b31"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:1ba203a891834ce369a03822281fc975f3b11faa",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T20:13:33Z",
+   "title": "Simplify contract wording in experience and summary",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/1ba203a891834ce369a03822281fc975f3b11faa",
+   "detail": "1ba203a"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:32",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T19:05:40Z",
+   "title": "Show experience as contract work with real dates",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/32",
+   "detail": "#32"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:32",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T18:01:16Z",
+   "title": "Show experience as contract work with real dates",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/32",
+   "detail": "#32"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:d65958c69f343a864cfa4fcf1d73340512c50ed8",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T18:01:07Z",
+   "title": "Show experience as contract work with real dates and add NVGO",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/d65958c69f343a864cfa4fcf1d73340512c50ed8",
+   "detail": "d65958c"
+  },
+  {
+   "id": "commit:RodrigoGomesDev:d88e7afef2bb1b2d9236f1e320456f40a09f4eb5",
+   "kind": "commit",
+   "repo": "RodrigoGomesDev",
+   "at": "2026-12-20T18:00:59Z",
+   "title": "Describe current work as contract work",
+   "url": "https://github.com/RodrigoGomesDev/RodrigoGomesDev/commit/d88e7afef2bb1b2d9236f1e320456f40a09f4eb5",
+   "detail": "d88e7af"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:31",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T17:20:33Z",
+   "title": "Carrossel de projetos: cards de tras limpos e swipe no trackpad",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/31",
+   "detail": "#31"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:31",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T17:20:05Z",
+   "title": "Carrossel de projetos: cards de tras limpos e swipe no trackpad",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/31",
+   "detail": "#31"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:46da83e5ce4d120b53d3d0108edb6418f71801ce",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T17:20:01Z",
+   "title": "Carrossel de projetos: cards de tras limpos e swipe no trackpad",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/46da83e5ce4d120b53d3d0108edb6418f71801ce",
+   "detail": "46da83e"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:30",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T17:05:43Z",
+   "title": "Projetos em carrossel empilhado",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/30",
+   "detail": "#30"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:30",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T17:05:13Z",
+   "title": "Projetos em carrossel empilhado",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/30",
+   "detail": "#30"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:2ce027b4f3a57f28695b8c752b8c30c22a7fa6aa",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T17:05:09Z",
+   "title": "Projetos em carrossel empilhado",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/2ce027b4f3a57f28695b8c752b8c30c22a7fa6aa",
+   "detail": "2ce027b"
+  },
+  {
+   "id": "deploy:clima-capitais:8706675180",
+   "kind": "deploy",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T15:16:19Z",
+   "endAt": "2026-12-20T23:43:00Z",
+   "title": "github-pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais",
+   "status": "success",
+   "detail": "d063f35"
+  },
+  {
+   "id": "ci:clima-capitais:50642579597",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T15:15:54Z",
+   "endAt": "2026-12-20T15:16:43Z",
+   "title": "pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50642579597",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "commit:clima-capitais:d063f359fee66512cfa28475393c0c64c58e5364",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T15:15:47Z",
+   "title": "data: snapshot 2026-12-19 (675 rows, 18 checks passed)",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/d063f359fee66512cfa28475393c0c64c58e5364",
+   "detail": "d063f35"
+  },
+  {
+   "id": "ci:clima-capitais:50642528790",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T15:15:27Z",
+   "endAt": "2026-12-20T15:15:52Z",
+   "title": "daily",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50642528790",
+   "status": "success",
+   "detail": "daily"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:29",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T06:00:03Z",
+   "title": "Favicon: R on a dark rounded square",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/29",
+   "detail": "#29"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:29",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T05:59:24Z",
+   "title": "Favicon: R on a dark rounded square",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/29",
+   "detail": "#29"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:828228c0fec42034b8cb7c2535201005c7585767",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T05:59:20Z",
+   "title": "Put the favicon's R on a dark rounded square",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/828228c0fec42034b8cb7c2535201005c7585767",
+   "detail": "828228c"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:28",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T05:57:33Z",
+   "title": "Portfolio favicon: the R mark",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/28",
+   "detail": "#28"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:28",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T05:56:55Z",
+   "title": "Portfolio favicon: the R mark",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/28",
+   "detail": "#28"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:01644b6dbd985afe1173b092daefb04df50fa30a",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T05:56:51Z",
+   "title": "Use the R mark as the site's favicon",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/01644b6dbd985afe1173b092daefb04df50fa30a",
+   "detail": "01644b6"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:27",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T05:38:04Z",
+   "title": "Kov page from real components, new copy and a 404 page",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/27",
+   "detail": "#27"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:27",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T05:37:22Z",
+   "title": "Kov page from real components, new copy and a 404 page",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/27",
+   "detail": "#27"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:bbc620c9e4cc7c967386a89c28ee9d0cc15acd66",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T05:37:14Z",
+   "title": "Rebuild the Kov page from the design canvas as real components",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/bbc620c9e4cc7c967386a89c28ee9d0cc15acd66",
+   "detail": "bbc620c"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:26",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T05:08:50Z",
+   "title": "Open the Kov boards in a lightbox instead of a new tab",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/26",
+   "detail": "#26"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:26",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T05:08:05Z",
+   "title": "Open the Kov boards in a lightbox instead of a new tab",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/26",
+   "detail": "#26"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:942b145733b7ed6c51e293ee05dc989b207a9267",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T05:08:01Z",
+   "title": "Open the Kov boards in a lightbox instead of a new tab",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/942b145733b7ed6c51e293ee05dc989b207a9267",
+   "detail": "942b145"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:25",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T04:59:40Z",
+   "title": "Show Kov's identity guide and mockups on its page",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/25",
+   "detail": "#25"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:25",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T04:59:10Z",
+   "title": "Show Kov's identity guide and mockups on its page",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/25",
+   "detail": "#25"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:cf0808a3626c16df2fa79c3256d8881fe44b0338",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T04:59:05Z",
+   "title": "Show Kov's identity guide and mockups on its page",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/cf0808a3626c16df2fa79c3256d8881fe44b0338",
+   "detail": "cf0808a"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:24",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T04:08:22Z",
+   "title": "Present Kov as its own project and credit its visual identity",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/24",
+   "detail": "#24"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:24",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T04:07:52Z",
+   "title": "Present Kov as its own project and credit its visual identity",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/24",
+   "detail": "#24"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:5da10d63b1cb3a9142e2ba64fbf0d75783b9808e",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T04:07:48Z",
+   "title": "Present Kov as its own project and credit its visual identity",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/5da10d63b1cb3a9142e2ba64fbf0d75783b9808e",
+   "detail": "5da10d6"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:23",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T04:04:58Z",
+   "title": "Kov section and page, ASCII Rubik's cube, Kov app icon as favicon",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/23",
+   "detail": "#23"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:e5526b78cf86d54b356b09580b5ef3f2994732c3",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T04:03:54Z",
+   "title": "Settle the cube beside the contact text and let it be spun",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/e5526b78cf86d54b356b09580b5ef3f2994732c3",
+   "detail": "e5526b7"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:286f56617172e75db40a4c0cf4699c0a65ffdb71",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T03:51:12Z",
+   "title": "Build the cube from scattered pieces as the page scrolls",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/286f56617172e75db40a4c0cf4699c0a65ffdb71",
+   "detail": "286f566"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:23",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T03:43:38Z",
+   "title": "Kov section and page, ASCII Rubik's cube, Kov app icon as favicon",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/23",
+   "detail": "#23"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:0d268ef66b93d3980dbd00e60a3bef733b90b5c6",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T03:43:25Z",
+   "title": "More space between the Kov mark and its letters",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/0d268ef66b93d3980dbd00e60a3bef733b90b5c6",
+   "detail": "0d268ef"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:e815f83b4aa7057e4b00d1685cc2adfdb0238c9a",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T03:28:52Z",
+   "title": "Add Kov screenshots to the Kov page",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/e815f83b4aa7057e4b00d1685cc2adfdb0238c9a",
+   "detail": "e815f83"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:ce594c22b854640a44f67cf7d062d2dc500ab945",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T03:12:46Z",
+   "title": "Move the cube to its own section as ASCII art, and show Kov as a feat…",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/ce594c22b854640a44f67cf7d062d2dc500ab945",
+   "detail": "ce594c2"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:641bbde107412b1d786c2b772eb05be1e814f264",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T03:05:07Z",
+   "title": "Add a Rubik's cube to the hero, a Kov section, and the Kov app icon a…",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/641bbde107412b1d786c2b772eb05be1e814f264",
+   "detail": "641bbde"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:22",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T00:14:34Z",
+   "title": "Reposition as AI Engineer focused on data",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/22",
+   "detail": "#22"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:22",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T00:13:39Z",
+   "title": "Reposition as AI Engineer focused on data",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/22",
+   "detail": "#22"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:be35bccfbca9cef120c271aba362df63c4021586",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-20T00:13:35Z",
+   "title": "Reposition as AI Engineer focused on data",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/be35bccfbca9cef120c271aba362df63c4021586",
+   "detail": "be35bcc"
+  },
+  {
+   "id": "commit:RodrigoGomesDev:f86739cf6643f500d0f2ffa8b44e44223c46be56",
+   "kind": "commit",
+   "repo": "RodrigoGomesDev",
+   "at": "2026-12-20T00:11:11Z",
+   "title": "Position profile as AI Engineer focused on data",
+   "url": "https://github.com/RodrigoGomesDev/RodrigoGomesDev/commit/f86739cf6643f500d0f2ffa8b44e44223c46be56",
+   "detail": "f86739c"
+  },
+  {
+   "id": "deploy:clima-capitais:8696010359",
+   "kind": "deploy",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T00:03:16Z",
+   "endAt": "2026-12-20T15:16:45Z",
+   "title": "github-pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais",
+   "status": "success",
+   "detail": "9022a99"
+  },
+  {
+   "id": "ci:clima-capitais:50557064904",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T00:02:51Z",
+   "endAt": "2026-12-20T00:03:21Z",
+   "title": "Merge pull request #2 from RodrigoGomesDev/plain-text-summary",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50557064904",
+   "status": "success",
+   "detail": "ci"
+  },
+  {
+   "id": "ci:clima-capitais:50557064947",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T00:02:51Z",
+   "endAt": "2026-12-20T00:03:32Z",
+   "title": "Merge pull request #2 from RodrigoGomesDev/plain-text-summary",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50557064947",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "pr_merged:clima-capitais:2",
+   "kind": "pr_merged",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T00:02:49Z",
+   "title": "Plain-text status labels in the quality summary",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/pull/2",
+   "detail": "#2"
+  },
+  {
+   "id": "ci:clima-capitais:50556974208",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T00:01:55Z",
+   "endAt": "2026-12-20T00:02:41Z",
+   "title": "Plain-text status labels in the quality summary",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50556974208",
+   "status": "success",
+   "detail": "ci"
+  },
+  {
+   "id": "pr_opened:clima-capitais:2",
+   "kind": "pr_opened",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T00:01:52Z",
+   "title": "Plain-text status labels in the quality summary",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/pull/2",
+   "detail": "#2"
+  },
+  {
+   "id": "commit:clima-capitais:d220a8625fdcfe1a15cff5f5b5e8f7cc4a547d56",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-20T00:01:49Z",
+   "title": "Use plain-text status labels in the data quality summary",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/d220a8625fdcfe1a15cff5f5b5e8f7cc4a547d56",
+   "detail": "d220a86"
+  },
+  {
+   "id": "commit:RodrigoGomesDev:b7b57da7ef4d57e26ba1798651de7c0797506ddd",
+   "kind": "commit",
+   "repo": "RodrigoGomesDev",
+   "at": "2026-12-20T00:01:22Z",
+   "title": "Rewrite profile README: no emoji, aligned role, stack as a table",
+   "url": "https://github.com/RodrigoGomesDev/RodrigoGomesDev/commit/b7b57da7ef4d57e26ba1798651de7c0797506ddd",
+   "detail": "b7b57da"
+  },
+  {
+   "id": "deploy:clima-capitais:8695065278",
+   "kind": "deploy",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T22:42:42Z",
+   "endAt": "2026-12-20T00:03:33Z",
+   "title": "github-pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais",
+   "status": "success",
+   "detail": "5e74d85"
+  },
+  {
+   "id": "ci:clima-capitais:50549325890",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T22:42:20Z",
+   "endAt": "2026-12-19T22:43:01Z",
+   "title": "Merge pull request #1 from RodrigoGomesDev/data-freshness-badge",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50549325890",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "ci:clima-capitais:50549325897",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T22:42:20Z",
+   "endAt": "2026-12-19T22:42:47Z",
+   "title": "Merge pull request #1 from RodrigoGomesDev/data-freshness-badge",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50549325897",
+   "status": "success",
+   "detail": "ci"
+  },
+  {
+   "id": "pr_merged:clima-capitais:1",
+   "kind": "pr_merged",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T22:42:18Z",
+   "title": "Data freshness badge in the README",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/pull/1",
+   "detail": "#1"
+  },
+  {
+   "id": "ci:clima-capitais:50549251666",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T22:41:35Z",
+   "endAt": "2026-12-19T22:42:06Z",
+   "title": "Data freshness badge in the README",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50549251666",
+   "status": "success",
+   "detail": "ci"
+  },
+  {
+   "id": "pr_opened:clima-capitais:1",
+   "kind": "pr_opened",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T22:41:32Z",
+   "title": "Data freshness badge in the README",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/pull/1",
+   "detail": "#1"
+  },
+  {
+   "id": "commit:clima-capitais:0ddb18ad288e3ea4994382554025ff713234cf77",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T22:41:22Z",
+   "title": "Show a data freshness badge in the README",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/0ddb18ad288e3ea4994382554025ff713234cf77",
+   "detail": "0ddb18a"
+  },
+  {
+   "id": "commit:clima-capitais:ba3e6d655a22f623f03b6ddd9619cee6ae56b4b6",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T22:40:59Z",
+   "title": "Write marts/badge.json with the manifest on every run",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/ba3e6d655a22f623f03b6ddd9619cee6ae56b4b6",
+   "detail": "ba3e6d6"
+  },
+  {
+   "id": "commit:clima-capitais:b2fb597718e4efb58826168a44bbacc3ad37cf9a",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T22:40:38Z",
+   "title": "Build a shields.io endpoint badge from the newest quality report",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/b2fb597718e4efb58826168a44bbacc3ad37cf9a",
+   "detail": "b2fb597"
+  },
+  {
+   "id": "deploy:tinysql:8690142893",
+   "kind": "deploy",
+   "repo": "tinysql",
+   "at": "2026-12-19T16:24:26Z",
+   "endAt": "2026-12-19T16:24:42Z",
+   "title": "github-pages",
+   "url": "https://rodrigogomesdev.github.io/tinysql/",
+   "status": "success",
+   "detail": "406ef49"
+  },
+  {
+   "id": "ci:tinysql:50510714603",
+   "kind": "ci",
+   "repo": "tinysql",
+   "at": "2026-12-19T16:24:01Z",
+   "endAt": "2026-12-19T16:24:43Z",
+   "title": "Merge pull request #2 from RodrigoGomesDev/explain-analyze",
+   "url": "https://github.com/RodrigoGomesDev/tinysql/actions/runs/50510714603",
+   "status": "success",
+   "detail": "Deploy to GitHub Pages"
+  },
+  {
+   "id": "ci:tinysql:50510714621",
+   "kind": "ci",
+   "repo": "tinysql",
+   "at": "2026-12-19T16:24:01Z",
+   "endAt": "2026-12-19T16:24:29Z",
+   "title": "Merge pull request #2 from RodrigoGomesDev/explain-analyze",
+   "url": "https://github.com/RodrigoGomesDev/tinysql/actions/runs/50510714621",
+   "status": "success",
+   "detail": "CI"
+  },
+  {
+   "id": "pr_merged:tinysql:2",
+   "kind": "pr_merged",
+   "repo": "tinysql",
+   "at": "2026-12-19T16:23:59Z",
+   "title": "EXPLAIN ANALYZE in SQL",
+   "url": "https://github.com/RodrigoGomesDev/tinysql/pull/2",
+   "detail": "#2"
+  },
+  {
+   "id": "ci:tinysql:50510617771",
+   "kind": "ci",
+   "repo": "tinysql",
+   "at": "2026-12-19T16:23:04Z",
+   "endAt": "2026-12-19T16:23:34Z",
+   "title": "EXPLAIN ANALYZE in SQL",
+   "url": "https://github.com/RodrigoGomesDev/tinysql/actions/runs/50510617771",
+   "status": "success",
+   "detail": "CI"
+  },
+  {
+   "id": "ci:tinysql:50510613895",
+   "kind": "ci",
+   "repo": "tinysql",
+   "at": "2026-12-19T16:23:02Z",
+   "endAt": "2026-12-19T16:23:28Z",
+   "title": "Document EXPLAIN and EXPLAIN ANALYZE in SQL",
+   "url": "https://github.com/RodrigoGomesDev/tinysql/actions/runs/50510613895",
+   "status": "success",
+   "detail": "CI"
+  },
+  {
+   "id": "pr_opened:tinysql:2",
+   "kind": "pr_opened",
+   "repo": "tinysql",
+   "at": "2026-12-19T16:23:02Z",
+   "title": "EXPLAIN ANALYZE in SQL",
+   "url": "https://github.com/RodrigoGomesDev/tinysql/pull/2",
+   "detail": "#2"
+  },
+  {
+   "id": "commit:tinysql:7fe530b76c5cb03bea06d6b2ff82f28411efb799",
+   "kind": "commit",
+   "repo": "tinysql",
+   "at": "2026-12-19T16:22:27Z",
+   "title": "Add an EXPLAIN ANALYZE sample and run every sample in tests",
+   "url": "https://github.com/RodrigoGomesDev/tinysql/commit/7fe530b76c5cb03bea06d6b2ff82f28411efb799",
+   "detail": "7fe530b"
+  },
+  {
+   "id": "commit:tinysql:907efcac9c4ec16567be4c1198a95b4de176c588",
+   "kind": "commit",
+   "repo": "tinysql",
+   "at": "2026-12-19T16:22:27Z",
+   "title": "Document EXPLAIN and EXPLAIN ANALYZE in SQL",
+   "url": "https://github.com/RodrigoGomesDev/tinysql/commit/907efcac9c4ec16567be4c1198a95b4de176c588",
+   "detail": "907efca"
+  },
+  {
+   "id": "commit:tinysql:ed7ddcb184e908d23bc0f9f13303a1ec333e4d9e",
+   "kind": "commit",
+   "repo": "tinysql",
+   "at": "2026-12-19T16:21:48Z",
+   "title": "Run the query for EXPLAIN ANALYZE and report rows per operator",
+   "url": "https://github.com/RodrigoGomesDev/tinysql/commit/ed7ddcb184e908d23bc0f9f13303a1ec333e4d9e",
+   "detail": "ed7ddcb"
+  },
+  {
+   "id": "commit:tinysql:159c8d2908d1c7c2547af0f96e626a8eefa078de",
+   "kind": "commit",
+   "repo": "tinysql",
+   "at": "2026-12-19T16:21:39Z",
+   "title": "Test EXPLAIN when it comes through db.query",
+   "url": "https://github.com/RodrigoGomesDev/tinysql/commit/159c8d2908d1c7c2547af0f96e626a8eefa078de",
+   "detail": "159c8d2"
+  },
+  {
+   "id": "commit:tinysql:4a3c6a4b0ab47b9779c6cca4e4c2cfbd50b55f88",
+   "kind": "commit",
+   "repo": "tinysql",
+   "at": "2026-12-19T16:21:08Z",
+   "title": "Parse EXPLAIN ANALYZE into the explain statement",
+   "url": "https://github.com/RodrigoGomesDev/tinysql/commit/4a3c6a4b0ab47b9779c6cca4e4c2cfbd50b55f88",
+   "detail": "4a3c6a4"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:21",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T14:30:44Z",
+   "title": "Reword Projects intro",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/21",
+   "detail": "#21"
+  },
+  {
+   "id": "deploy:clima-capitais:8688623018",
+   "kind": "deploy",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:30:17Z",
+   "endAt": "2026-12-19T22:43:02Z",
+   "title": "github-pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais",
+   "status": "success",
+   "detail": "6c49bc9"
+  },
+  {
+   "id": "ci:clima-capitais:50499103957",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:29:56Z",
+   "endAt": "2026-12-19T14:30:24Z",
+   "title": "Docs: dashboard fetches Parquet files with parallel GETs, not range r…",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50499103957",
+   "status": "success",
+   "detail": "ci"
+  },
+  {
+   "id": "ci:clima-capitais:50499104022",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:29:56Z",
+   "endAt": "2026-12-19T14:30:35Z",
+   "title": "Docs: dashboard fetches Parquet files with parallel GETs, not range r…",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50499104022",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "commit:clima-capitais:6c49bc92aa0d5842edaaa99037da3c9849769306",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:29:53Z",
+   "title": "Docs: dashboard fetches Parquet files with parallel GETs, not range r…",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/6c49bc92aa0d5842edaaa99037da3c9849769306",
+   "detail": "6c49bc9"
+  },
+  {
+   "id": "commit:RodrigoGomesDev:26a0dceae0d81869473d4e1ad7324f09d8d22611",
+   "kind": "commit",
+   "repo": "RodrigoGomesDev",
+   "at": "2026-12-19T14:29:51Z",
+   "title": "Reword featured projects intro",
+   "url": "https://github.com/RodrigoGomesDev/RodrigoGomesDev/commit/26a0dceae0d81869473d4e1ad7324f09d8d22611",
+   "detail": "26a0dce"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:21",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T14:29:50Z",
+   "title": "Reword Projects intro",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/21",
+   "detail": "#21"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:2124ba1391238cf4d27fbbe68101beed22b242c2",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T14:29:47Z",
+   "title": "Reword Projects intro: not every project runs only in the browser",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/2124ba1391238cf4d27fbbe68101beed22b242c2",
+   "detail": "2124ba1"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:20",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T14:28:16Z",
+   "title": "Add clima-capitais as the featured project",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/20",
+   "detail": "#20"
+  },
+  {
+   "id": "commit:RodrigoGomesDev:b8352efb717c690596bab42c251d61cb7ff8d899",
+   "kind": "commit",
+   "repo": "RodrigoGomesDev",
+   "at": "2026-12-19T14:27:47Z",
+   "title": "Add clima-capitais to featured projects",
+   "url": "https://github.com/RodrigoGomesDev/RodrigoGomesDev/commit/b8352efb717c690596bab42c251d61cb7ff8d899",
+   "detail": "b8352ef"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:20",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T14:27:40Z",
+   "title": "Add clima-capitais as the featured project",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/20",
+   "detail": "#20"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:5c39417f26f3247e1dc72007573e45026840c656",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T14:27:36Z",
+   "title": "Add clima-capitais as the featured project",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/5c39417f26f3247e1dc72007573e45026840c656",
+   "detail": "5c39417"
+  },
+  {
+   "id": "deploy:clima-capitais:8688403287",
+   "kind": "deploy",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:13:04Z",
+   "endAt": "2026-12-19T14:30:36Z",
+   "title": "github-pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais",
+   "status": "success",
+   "detail": "c24683b"
+  },
+  {
+   "id": "ci:clima-capitais:50497402985",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:12:45Z",
+   "endAt": "2026-12-19T14:13:23Z",
+   "title": "Download hourly partitions in parallel on the first query that needs …",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50497402985",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "ci:clima-capitais:50497402988",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:12:45Z",
+   "endAt": "2026-12-19T14:13:12Z",
+   "title": "Download hourly partitions in parallel on the first query that needs …",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50497402988",
+   "status": "success",
+   "detail": "ci"
+  },
+  {
+   "id": "commit:clima-capitais:c24683ba47585d94ebb093d4151fe02cc1974601",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:12:42Z",
+   "title": "Download hourly partitions in parallel on the first query that needs …",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/c24683ba47585d94ebb093d4151fe02cc1974601",
+   "detail": "c24683b"
+  },
+  {
+   "id": "deploy:clima-capitais:8688367124",
+   "kind": "deploy",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:10:17Z",
+   "endAt": "2026-12-19T14:13:25Z",
+   "title": "github-pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais",
+   "status": "success",
+   "detail": "99138c7"
+  },
+  {
+   "id": "ci:clima-capitais:50497118199",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:09:58Z",
+   "endAt": "2026-12-19T14:10:35Z",
+   "title": "Fetch lake files with one GET each instead of HEAD plus range requests",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50497118199",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "ci:clima-capitais:50497118294",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:09:58Z",
+   "endAt": "2026-12-19T14:10:32Z",
+   "title": "Fetch lake files with one GET each instead of HEAD plus range requests",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50497118294",
+   "status": "success",
+   "detail": "ci"
+  },
+  {
+   "id": "commit:clima-capitais:99138c7cf2080baa8dba1b632250f493a0c76329",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:09:54Z",
+   "title": "Fetch lake files with one GET each instead of HEAD plus range requests",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/99138c7cf2080baa8dba1b632250f493a0c76329",
+   "detail": "99138c7"
+  },
+  {
+   "id": "deploy:clima-capitais:8688319059",
+   "kind": "deploy",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:06:39Z",
+   "endAt": "2026-12-19T14:10:36Z",
+   "title": "github-pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais",
+   "status": "success",
+   "detail": "bbb1612"
+  },
+  {
+   "id": "ci:clima-capitais:50496749781",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:06:16Z",
+   "endAt": "2026-12-19T14:06:55Z",
+   "title": "pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50496749781",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "commit:clima-capitais:bbb16123cde66fdf2cd1260c10e048c441e208ec",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:06:11Z",
+   "title": "data: snapshot 2026-12-18 (675 rows, 18 checks passed)",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/bbb16123cde66fdf2cd1260c10e048c441e208ec",
+   "detail": "bbb1612"
+  },
+  {
+   "id": "ci:clima-capitais:50496701025",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:05:47Z",
+   "endAt": "2026-12-19T14:06:15Z",
+   "title": "daily",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50496701025",
+   "status": "success",
+   "detail": "daily"
+  },
+  {
+   "id": "deploy:clima-capitais:8688298586",
+   "kind": "deploy",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:05:07Z",
+   "endAt": "2026-12-19T14:06:57Z",
+   "title": "github-pages",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais",
+   "status": "success",
+   "detail": "0459ccb"
+  },
+  {
+   "id": "ci:clima-capitais:50496568082",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:04:30Z",
+   "endAt": "2026-12-19T14:05:03Z",
+   "title": "Write the README: architecture, contracts, idempotency, automation, l…",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50496568082",
+   "status": "success",
+   "detail": "ci"
+  },
+  {
+   "id": "ci:clima-capitais:50496568132",
+   "kind": "ci",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:04:30Z",
+   "endAt": "2026-12-19T14:05:23Z",
+   "title": "Write the README: architecture, contracts, idempotency, automation, l…",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/actions/runs/50496568132",
+   "status": "success",
+   "detail": "pages"
+  },
+  {
+   "id": "commit:clima-capitais:0459ccbba804666c5ce382f608b46954a45d802d",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:03:51Z",
+   "title": "Write the README: architecture, contracts, idempotency, automation, l…",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/0459ccbba804666c5ce382f608b46954a45d802d",
+   "detail": "0459ccb"
+  },
+  {
+   "id": "commit:clima-capitais:31616d05920fc0915dbc4aab7e1ad73769462a1e",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:03:51Z",
+   "title": "Draw chart guide labels above the series and label the data date",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/31616d05920fc0915dbc4aab7e1ad73769462a1e",
+   "detail": "31616d0"
+  },
+  {
+   "id": "commit:clima-capitais:0370c55a48046751d31ccda1c3a87ed4caa8bd29",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:02:15Z",
+   "title": "Add CI, the scheduled daily snapshot workflow and the Pages deploy",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/0370c55a48046751d31ccda1c3a87ed4caa8bd29",
+   "detail": "0370c55"
+  },
+  {
+   "id": "commit:clima-capitais:f95e8b98aa21ee6d59e9cb5e8214b3868e35b37a",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:02:15Z",
+   "title": "Add MIT license",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/f95e8b98aa21ee6d59e9cb5e8214b3868e35b37a",
+   "detail": "f95e8b9"
+  },
+  {
+   "id": "commit:clima-capitais:e21098361158f5bfcaa5c3d870cee479fcb64c3e",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:01:43Z",
+   "title": "Dashboard shell: Vite + React with DuckDB-WASM reading the lake over …",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/e21098361158f5bfcaa5c3d870cee479fcb64c3e",
+   "detail": "e210983"
+  },
+  {
+   "id": "commit:clima-capitais:f25f707d5bbed35eebe2d2f9a29844c14e7935aa",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:01:43Z",
+   "title": "Dashboard panels: capital tile map, city charts, rankings, anomalies,…",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/f25f707d5bbed35eebe2d2f9a29844c14e7935aa",
+   "detail": "f25f707"
+  },
+  {
+   "id": "commit:clima-capitais:530c446ef644a40d97c6228be34d6cc9a96befa1",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T14:01:38Z",
+   "title": "Add ESLint with type-aware rules and fix what it found",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/530c446ef644a40d97c6228be34d6cc9a96befa1",
+   "detail": "530c446"
+  },
+  {
+   "id": "pr_merged:rodrigogomesdev.com:19",
+   "kind": "pr_merged",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T13:57:59Z",
+   "title": "Restore kiwi, regex-automata and json2types with project pages",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/19",
+   "detail": "#19"
+  },
+  {
+   "id": "commit:RodrigoGomesDev:ffe384a12ef1df919508fd2c831b2e6baa27a09b",
+   "kind": "commit",
+   "repo": "RodrigoGomesDev",
+   "at": "2026-12-19T13:57:32Z",
+   "title": "Add kiwi-lang, regex-automata and json2types to featured projects",
+   "url": "https://github.com/RodrigoGomesDev/RodrigoGomesDev/commit/ffe384a12ef1df919508fd2c831b2e6baa27a09b",
+   "detail": "ffe384a"
+  },
+  {
+   "id": "pr_opened:rodrigogomesdev.com:19",
+   "kind": "pr_opened",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T13:57:19Z",
+   "title": "Restore kiwi, regex-automata and json2types with project pages",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/pull/19",
+   "detail": "#19"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:e0a8693f7e661b9e90bb0a8f7819cbb3f9edb499",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T13:57:15Z",
+   "title": "Restore kiwi, regex-automata and json2types with project pages",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/e0a8693f7e661b9e90bb0a8f7819cbb3f9edb499",
+   "detail": "e0a8693"
+  },
+  {
+   "id": "commit:clima-capitais:07147f7a5c6a4bec996f0a17392904a77a7478c4",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T13:53:18Z",
+   "title": "data: snapshot 2026-12-17 (675 rows, 18 checks passed)",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/07147f7a5c6a4bec996f0a17392904a77a7478c4",
+   "detail": "07147f7"
+  },
+  {
+   "id": "commit:clima-capitais:60e9f37fbe1ea87cde28e870f99cf0e36594d4da",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T13:53:06Z",
+   "title": "Backfill 2026-11-04..2026-12-16 for all 27 capitals",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/60e9f37fbe1ea87cde28e870f99cf0e36594d4da",
+   "detail": "60e9f37"
+  },
+  {
+   "id": "commit:clima-capitais:65d05e86a69e8d392c7af05879af9d2384576686",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T13:52:56Z",
+   "title": "Summarize partition writes by status in the run summary",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/65d05e86a69e8d392c7af05879af9d2384576686",
+   "detail": "65d05e8"
+  },
+  {
+   "id": "commit:clima-capitais:4246fe5a4bd311ac74f6502a7dfec5a5758beb16",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T13:52:22Z",
+   "title": "Test the extractor with mocked HTTP, the contracts, the checks and th…",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/4246fe5a4bd311ac74f6502a7dfec5a5758beb16",
+   "detail": "4246fe5"
+  },
+  {
+   "id": "commit:clima-capitais:44a398511bd0ed602d502147f81e22721852ae28",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T13:52:22Z",
+   "title": "Wire extract, validate, load and transform into daily and backfill co…",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/44a398511bd0ed602d502147f81e22721852ae28",
+   "detail": "44a3985"
+  },
+  {
+   "id": "commit:clima-capitais:c65e39540c695d0d8ed0841b1103b94682c16b50",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T13:50:01Z",
+   "title": "Add DuckDB SQL models: rolling 7-day averages, 30-day anomalies, rank…",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/c65e39540c695d0d8ed0841b1103b94682c16b50",
+   "detail": "c65e395"
+  },
+  {
+   "id": "commit:clima-capitais:d85a2c8e45585db48437b1a5cd18726fa2246431",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T13:48:56Z",
+   "title": "Load validated rows into Hive-partitioned Parquet via DuckDB, idempot…",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/d85a2c8e45585db48437b1a5cd18726fa2246431",
+   "detail": "d85a2c8"
+  },
+  {
+   "id": "commit:clima-capitais:1688769912250d177fe6bed8afb9da329cef67c9",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T13:47:35Z",
+   "title": "Add quality checks: contracts, completeness, ranges, uniqueness, fres…",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/1688769912250d177fe6bed8afb9da329cef67c9",
+   "detail": "1688769"
+  },
+  {
+   "id": "commit:clima-capitais:70ef389d5f62eed4ad867024729eb7dcc9cc7630",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T13:46:30Z",
+   "title": "Define zod data contracts and normalize Open-Meteo payloads into rows",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/70ef389d5f62eed4ad867024729eb7dcc9cc7630",
+   "detail": "70ef389"
+  },
+  {
+   "id": "commit:clima-capitais:ac0c156ffe889116b7d40bf7b04a082f5c7a25e2",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T13:45:40Z",
+   "title": "Add HTTP client with timeouts, backoff and bounded concurrency",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/ac0c156ffe889116b7d40bf7b04a082f5c7a25e2",
+   "detail": "ac0c156"
+  },
+  {
+   "id": "commit:clima-capitais:9711b4ed4b5d3ba9337beec6387c82f749750920",
+   "kind": "commit",
+   "repo": "clima-capitais",
+   "at": "2026-12-19T13:45:23Z",
+   "title": "Scaffold project with the 27 state capitals and date helpers",
+   "url": "https://github.com/RodrigoGomesDev/clima-capitais/commit/9711b4ed4b5d3ba9337beec6387c82f749750920",
+   "detail": "9711b4e"
+  },
+  {
+   "id": "deploy:regex-automata:8688051988",
+   "kind": "deploy",
+   "repo": "regex-automata",
+   "at": "2026-12-19T13:44:56Z",
+   "endAt": "2026-12-19T13:45:12Z",
+   "title": "github-pages",
+   "url": "https://rodrigogomesdev.github.io/regex-automata/",
+   "status": "success",
+   "detail": "65630d2"
+  },
+  {
+   "id": "deploy:kiwi-lang:8688049488",
+   "kind": "deploy",
+   "repo": "kiwi-lang",
+   "at": "2026-12-19T13:44:43Z",
+   "endAt": "2026-12-19T13:44:59Z",
+   "title": "github-pages",
+   "url": "https://rodrigogomesdev.github.io/kiwi-lang/",
+   "status": "success",
+   "detail": "1dbb12d"
+  },
+  {
+   "id": "deploy:json2types:8688048940",
+   "kind": "deploy",
+   "repo": "json2types",
+   "at": "2026-12-19T13:44:40Z",
+   "endAt": "2026-12-19T13:45:00Z",
+   "title": "github-pages",
+   "url": "https://rodrigogomesdev.github.io/json2types/",
+   "status": "success",
+   "detail": "8372a2a"
+  },
+  {
+   "id": "ci:kiwi-lang:50494634883",
+   "kind": "ci",
+   "repo": "kiwi-lang",
+   "at": "2026-12-19T13:44:18Z",
+   "endAt": "2026-12-19T13:44:59Z",
+   "title": "Deploy to GitHub Pages",
+   "url": "https://github.com/RodrigoGomesDev/kiwi-lang/actions/runs/50494634883",
+   "status": "success",
+   "detail": "Deploy to GitHub Pages"
+  },
+  {
+   "id": "ci:regex-automata:50494630193",
+   "kind": "ci",
+   "repo": "regex-automata",
+   "at": "2026-12-19T13:44:15Z",
+   "endAt": "2026-12-19T13:45:12Z",
+   "title": "Deploy to GitHub Pages",
+   "url": "https://github.com/RodrigoGomesDev/regex-automata/actions/runs/50494630193",
+   "status": "success",
+   "detail": "Deploy to GitHub Pages"
+  },
+  {
+   "id": "ci:json2types:50494625180",
+   "kind": "ci",
+   "repo": "json2types",
+   "at": "2026-12-19T13:44:12Z",
+   "endAt": "2026-12-19T13:45:00Z",
+   "title": "Deploy to GitHub Pages",
+   "url": "https://github.com/RodrigoGomesDev/json2types/actions/runs/50494625180",
+   "status": "success",
+   "detail": "Deploy to GitHub Pages"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:d89e6ed7a222f96131be1473ba5df7d469e18dcc",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T04:33:47Z",
+   "title": "Remove the Projects section from the CV PDF",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/d89e6ed7a222f96131be1473ba5df7d469e18dcc",
+   "detail": "d89e6ed"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:55d2bd6b03739823444822a120c1fa61c5e8b6bc",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T04:32:33Z",
+   "title": "Translate tinysql console errors",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/55d2bd6b03739823444822a120c1fa61c5e8b6bc",
+   "detail": "55d2bd6"
+  },
+  {
+   "id": "deploy:tinysql:8681403982",
+   "kind": "deploy",
+   "repo": "tinysql",
+   "at": "2026-12-19T04:30:02Z",
+   "endAt": "2026-12-19T16:24:44Z",
+   "title": "github-pages",
+   "url": "https://github.com/RodrigoGomesDev/tinysql",
+   "status": "success",
+   "detail": "4c3634d"
+  },
+  {
+   "id": "ci:tinysql:50443522061",
+   "kind": "ci",
+   "repo": "tinysql",
+   "at": "2026-12-19T04:29:23Z",
+   "endAt": "2026-12-19T04:29:46Z",
+   "title": "Merge pull request #1 from RodrigoGomesDev/error-codes",
+   "url": "https://github.com/RodrigoGomesDev/tinysql/actions/runs/50443522061",
+   "status": "success",
+   "detail": "CI"
+  },
+  {
+   "id": "ci:tinysql:50443522138",
+   "kind": "ci",
+   "repo": "tinysql",
+   "at": "2026-12-19T04:29:23Z",
+   "endAt": "2026-12-19T04:30:18Z",
+   "title": "Merge pull request #1 from RodrigoGomesDev/error-codes",
+   "url": "https://github.com/RodrigoGomesDev/tinysql/actions/runs/50443522138",
+   "status": "success",
+   "detail": "Deploy to GitHub Pages"
+  },
+  {
+   "id": "pr_merged:tinysql:1",
+   "kind": "pr_merged",
+   "repo": "tinysql",
+   "at": "2026-12-19T04:29:20Z",
+   "title": "Stable error codes and params",
+   "url": "https://github.com/RodrigoGomesDev/tinysql/pull/1",
+   "detail": "#1"
+  },
+  {
+   "id": "ci:tinysql:50443446102",
+   "kind": "ci",
+   "repo": "tinysql",
+   "at": "2026-12-19T04:28:29Z",
+   "endAt": "2026-12-19T04:29:10Z",
+   "title": "Stable error codes and params",
+   "url": "https://github.com/RodrigoGomesDev/tinysql/actions/runs/50443446102",
+   "status": "success",
+   "detail": "CI"
+  },
+  {
+   "id": "ci:tinysql:50443442650",
+   "kind": "ci",
+   "repo": "tinysql",
+   "at": "2026-12-19T04:28:27Z",
+   "endAt": "2026-12-19T04:28:59Z",
+   "title": "Give every engine error a stable code and params",
+   "url": "https://github.com/RodrigoGomesDev/tinysql/actions/runs/50443442650",
+   "status": "success",
+   "detail": "CI"
+  },
+  {
+   "id": "pr_opened:tinysql:1",
+   "kind": "pr_opened",
+   "repo": "tinysql",
+   "at": "2026-12-19T04:28:26Z",
+   "title": "Stable error codes and params",
+   "url": "https://github.com/RodrigoGomesDev/tinysql/pull/1",
+   "detail": "#1"
+  },
+  {
+   "id": "commit:tinysql:f9134ac6b7fecf32bd8f9244a20b60238478172c",
+   "kind": "commit",
+   "repo": "tinysql",
+   "at": "2026-12-19T04:28:22Z",
+   "title": "Give every engine error a stable code and params",
+   "url": "https://github.com/RodrigoGomesDev/tinysql/commit/f9134ac6b7fecf32bd8f9244a20b60238478172c",
+   "detail": "f9134ac"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:423df01041eee73584e243ec9545ba06d0d6ad73",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T04:17:22Z",
+   "title": "Lighthouse 100: robots, sitemap, contrast and shorter hydration tasks",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/423df01041eee73584e243ec9545ba06d0d6ad73",
+   "detail": "423df01"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:5d5121f3e29f1d89a8d2f36dd861199b56de0763",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T04:03:42Z",
+   "title": "GitHub activity graph",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/5d5121f3e29f1d89a8d2f36dd861199b56de0763",
+   "detail": "5d5121f"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:fc4728d3356c44bb4fc62bdad8313aab81e3b1e8",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T03:59:51Z",
+   "title": "Downloadable CV generated from the site content",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/fc4728d3356c44bb4fc62bdad8313aab81e3b1e8",
+   "detail": "fc4728d"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:d1e2aa8f643670e1cc9b03daf67c75bee2c5d6db",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T03:56:36Z",
+   "title": "Embedded tinysql console on the project page",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/d1e2aa8f643670e1cc9b03daf67c75bee2c5d6db",
+   "detail": "d1e2aa8"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:e32777046dddf9db3690ae6acfaf90481152a026",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T03:53:17Z",
+   "title": "Project pages",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/e32777046dddf9db3690ae6acfaf90481152a026",
+   "detail": "e327770"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:a37c9ba63496465527c1a242746c13a010dc1226",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T03:44:26Z",
+   "title": "Living timeline in Experience",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/a37c9ba63496465527c1a242746c13a010dc1226",
+   "detail": "a37c9ba"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:b1a9fae515b6adbeaa484173d8feaff7249566f8",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T03:42:16Z",
+   "title": "Scramble text into the other language when switching locale",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/b1a9fae515b6adbeaa484173d8feaff7249566f8",
+   "detail": "b1a9fae"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:bf5c8ed94085e927db20703e4c46916b989ea08d",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T03:38:31Z",
+   "title": "Command palette (⌘K / Ctrl+K)",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/bf5c8ed94085e927db20703e4c46916b989ea08d",
+   "detail": "bf5c8ed"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:19f661c1f5fd88c04ae0c19dd680a35a5e280cec",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T03:34:45Z",
+   "title": "Open Graph and Twitter images per locale",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/19f661c1f5fd88c04ae0c19dd680a35a5e280cec",
+   "detail": "19f661c"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:5b2336bc1e9edda200ae3c0935a65982c56aef7d",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T03:23:27Z",
+   "title": "Interactive dot field: spring physics, pointer repulsion, click shock…",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/5b2336bc1e9edda200ae3c0935a65982c56aef7d",
+   "detail": "5b2336b"
+  },
+  {
+   "id": "commit:rodrigogomesdev.com:2138c371cac58cd5d6e5206b6a021c3150b32ae1",
+   "kind": "commit",
+   "repo": "rodrigogomesdev.com",
+   "at": "2026-12-19T03:06:37Z",
+   "title": "Graphite theme: monochrome palette, dotted grid, film grain and mono …",
+   "url": "https://github.com/RodrigoGomesDev/rodrigogomesdev.com/commit/2138c371cac58cd5d6e5206b6a021c3150b32ae1",
+   "detail": "2138c37"
+  }
+ ]
+}
